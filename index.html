@@ -1,0 +1,2144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Председатель">
+<meta name="theme-color" content="#05070d">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Председатель: Футбольная Империя 2.0</title>
+<style>
+:root{
+  --bg:#05070d; --panel:rgba(20,28,46,.72); --panel2:rgba(33,45,72,.85); --line:rgba(82,100,140,.32);
+  --text:#e8eef7; --dim:#8fa0b8; --gold:#f5c542; --green:#3ddc84; --red:#ff5d5d; --blue:#5aa7ff;
+  --side:236px; --noti:308px;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{-webkit-text-size-adjust:100%; text-size-adjust:100%;}
+body{
+  -webkit-tap-highlight-color:transparent;
+  overscroll-behavior-y:none;
+  background:
+    radial-gradient(1100px 560px at 78% 112%, rgba(38,76,158,.55) 0%, rgba(38,76,158,0) 62%),
+    radial-gradient(900px 480px at 28% 118%, rgba(64,48,140,.38) 0%, rgba(64,48,140,0) 60%),
+    radial-gradient(700px 380px at 55% 0%, rgba(30,48,90,.30) 0%, rgba(30,48,90,0) 65%),
+    linear-gradient(180deg,#070a12 0%, #05070d 55%, #060b18 100%);
+  background-attachment:fixed;
+  color:var(--text); font-family:'Segoe UI',Roboto,Arial,sans-serif; font-size:14px; min-height:100vh;}
+h1,h2,h3{font-weight:600;}
+
+/* ---- left sidebar ---- */
+.sidebar{position:fixed; left:0; top:0; bottom:0; width:var(--side); z-index:70;
+  background:rgba(13,18,30,.82); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  border-right:1px solid var(--line); display:flex; flex-direction:column; padding:14px 10px 12px;}
+.side-brand{font-size:1rem; font-weight:700; color:var(--text); padding:6px 12px 14px; letter-spacing:.2px; display:flex; align-items:center; gap:8px;}
+.side-brand .spark{font-size:1.2rem;}
+.side-label{font-size:.72rem; color:var(--dim); text-transform:uppercase; letter-spacing:.8px; padding:10px 12px 6px;}
+nav{display:flex; flex-direction:column; gap:2px; overflow-y:auto; flex:1; scrollbar-width:thin;}
+nav button{display:flex; align-items:center; gap:9px; width:100%; text-align:left; background:transparent; color:#c7d2e4; border:none; padding:9px 12px; border-radius:10px; cursor:pointer; font-size:.9rem; transition:.13s;}
+nav button:hover{color:var(--text); background:rgba(255,255,255,.06);}
+nav button.active{color:var(--text); background:rgba(255,255,255,.12); font-weight:600;}
+nav button.active::before{content:''; width:3px; height:16px; border-radius:3px; background:var(--gold); margin-left:-6px;}
+.side-foot{border-top:1px solid var(--line); margin-top:8px; padding:10px 12px 0; font-size:.72rem; color:var(--dim); line-height:1.5;}
+
+/* ---- content column ---- */
+.content{margin-left:var(--side); margin-right:var(--noti); min-height:100vh; padding-bottom:96px;}
+.topbar{position:sticky; top:0; z-index:50; background:rgba(9,13,22,.72); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid var(--line); padding:10px 18px; display:flex; flex-wrap:wrap; gap:14px; align-items:center;}
+.club-title{font-size:1.15rem; color:var(--gold); font-weight:700; margin-right:8px;}
+.stat{font-size:.85rem; color:var(--dim);}
+.stat b{color:var(--text); font-size:.95rem;}
+.stat .money{color:var(--green);}
+main{padding:18px; max-width:1100px; margin:0;}
+
+/* ---- right notifications panel ---- */
+.notibar{position:fixed; right:0; top:0; bottom:0; width:var(--noti); z-index:65;
+  background:rgba(13,18,30,.82); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  border-left:1px solid var(--line); display:flex; flex-direction:column;}
+.noti-head{padding:14px 16px 10px; font-size:.95rem; font-weight:700; color:var(--text); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:8px; flex-shrink:0;}
+.noti-head .cnt{margin-left:auto; font-size:.72rem; color:var(--dim); font-weight:400;}
+.noti-close{display:none; margin-left:8px; background:transparent; border:1px solid var(--line); color:var(--dim); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:.85rem; align-items:center;}
+.noti-list{flex:1; overflow-y:auto; padding:10px 12px 14px; scrollbar-width:thin;}
+.noti-item{background:rgba(255,255,255,.035); border:1px solid rgba(82,100,140,.22); border-left:3px solid var(--dim); border-radius:10px; padding:8px 10px; margin-bottom:8px; font-size:.8rem; line-height:1.45;}
+.noti-item .nt-date{font-size:.68rem; color:var(--dim); margin-bottom:3px; display:flex; align-items:center; gap:6px;}
+.noti-item .nt-date .nt-tag{font-size:.62rem; padding:0 6px; border-radius:8px; border:1px solid currentColor; line-height:1.5;}
+.noti-item.nt-transfer{border-left-color:var(--green);} .noti-item.nt-transfer .nt-tag{color:var(--green);}
+.noti-item.nt-match{border-left-color:var(--blue);} .noti-item.nt-match .nt-tag{color:var(--blue);}
+.noti-item.nt-win{border-left-color:var(--green);} .noti-item.nt-win .nt-tag{color:var(--green);}
+.noti-item.nt-loss{border-left-color:var(--red);} .noti-item.nt-loss .nt-tag{color:var(--red);}
+.noti-item.nt-money{border-left-color:var(--gold);} .noti-item.nt-money .nt-tag{color:var(--gold);}
+.noti-item.nt-alert{border-left-color:var(--red); background:rgba(255,93,93,.06);} .noti-item.nt-alert .nt-tag{color:var(--red);}
+.noti-item.nt-info .nt-tag{color:var(--dim);}
+.noti-empty{color:var(--dim); font-size:.8rem; text-align:center; padding:20px 8px;}
+.clickable{cursor:pointer; border-bottom:1px dashed rgba(143,160,184,.55);}
+.clickable:hover{color:var(--gold); border-bottom-color:var(--gold);}
+.card{background:var(--panel); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin-bottom:14px;}
+.card-title{font-size:.95rem; color:var(--gold); margin-bottom:10px; font-weight:600;}
+.grid2{display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr)); gap:14px;}
+.grid3{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px;}
+table{width:100%; border-collapse:collapse; font-size:.85rem;}
+th{color:var(--dim); text-align:left; padding:5px 7px; border-bottom:1px solid var(--line); font-weight:500;}
+td{padding:5px 7px; border-bottom:1px solid rgba(38,52,79,.45);}
+tr.me td{background:rgba(245,197,66,.09); color:var(--gold);}
+.btn{background:var(--panel2); color:var(--text); border:1px solid var(--line); padding:6px 12px; border-radius:8px; cursor:pointer; font-size:.85rem;}
+.btn:hover{border-color:var(--gold); color:var(--gold);}
+.btn:disabled{opacity:.38; cursor:not-allowed;}
+.btn:disabled:hover{border-color:var(--line); color:var(--text);}
+.btn.gold{background:var(--gold); color:#10182b; border-color:var(--gold); font-weight:600;}
+.btn.red{border-color:var(--red); color:var(--red);}
+.btn.sm{padding:3px 9px; font-size:.78rem;}
+.tag{display:inline-block; padding:1px 8px; border-radius:20px; font-size:.72rem; border:1px solid var(--line); color:var(--dim);}
+.tag.gold{border-color:var(--gold); color:var(--gold);}
+.tag.green{border-color:var(--green); color:var(--green);}
+.tag.red{border-color:var(--red); color:var(--red);}
+.tag.blue{border-color:var(--blue); color:var(--blue);}
+.footer{position:fixed; bottom:0; left:var(--side); right:var(--noti); background:rgba(9,13,22,.78); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-top:1px solid var(--line); padding:10px 16px; display:flex; gap:10px; align-items:center; z-index:60; flex-wrap:wrap;}
+.footer .date{font-size:.92rem; color:var(--gold); min-width:170px;}
+.news{flex:1; font-size:.8rem; color:var(--dim); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:140px;}
+.row{display:flex; justify-content:space-between; align-items:center; padding:7px 4px; border-bottom:1px solid rgba(38,52,79,.45); gap:10px; flex-wrap:wrap;}
+.row .info{flex:1; min-width:200px;}
+.row .nm{font-weight:600;}
+.row .ds{font-size:.78rem; color:var(--dim); margin-top:2px;}
+.row .acts{display:flex; gap:6px; align-items:center; flex-wrap:wrap;}
+.kpi{background:var(--panel2); border-radius:10px; padding:10px 12px; text-align:center;}
+.kpi .v{font-size:1.25rem; font-weight:700; color:var(--gold);}
+.kpi .l{font-size:.74rem; color:var(--dim); margin-top:2px;}
+.bar{height:8px; background:#0c1424; border-radius:6px; overflow:hidden; margin-top:4px;}
+.bar i{display:block; height:100%; background:var(--green);}
+.newslist div{padding:5px 0; border-bottom:1px solid rgba(38,52,79,.4); font-size:.84rem;}
+.modal-bg{position:fixed; inset:0; background:rgba(0,0,0,.65); z-index:100; display:none; align-items:center; justify-content:center;}
+.modal-bg.on{display:flex;}
+.modal{background:rgba(18,26,44,.92); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border:1px solid var(--gold); border-radius:14px; padding:20px; max-width:560px; width:92%; max-height:84vh; overflow:auto;}
+.select-club{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:14px;}
+.club-card{background:var(--panel2); border:1px solid var(--line); border-radius:12px; padding:16px; cursor:pointer; transition:.15s;}
+.club-card:hover{border-color:var(--gold); transform:translateY(-2px);}
+.club-card .b{font-size:2rem;}
+.club-card .n{font-weight:700; color:var(--gold); margin:6px 0;}
+.club-card .d{font-size:.8rem; color:var(--dim); line-height:1.45;}
+textarea{width:100%; min-height:120px; background:#0c1424; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:8px; font-size:.75rem;}
+.warn{background:rgba(255,93,93,.1); border-left:3px solid var(--red); padding:8px 12px; border-radius:0 8px 8px 0; font-size:.82rem; margin:8px 0;}
+.note{background:rgba(90,167,255,.08); border-left:3px solid var(--blue); padding:8px 12px; border-radius:0 8px 8px 0; font-size:.82rem; margin:8px 0;}
+/* ---- floating notifications toggle (narrow screens) ---- */
+.noti-fab{display:none; position:fixed; right:14px; bottom:calc(86px + env(safe-area-inset-bottom)); z-index:80;
+  width:48px; height:48px; border-radius:50%; border:1px solid var(--line); cursor:pointer;
+  background:rgba(20,28,46,.92); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+  color:var(--text); font-size:1.25rem; align-items:center; justify-content:center;
+  box-shadow:0 4px 18px rgba(0,0,0,.5);}
+.noti-fab .dot{position:absolute; top:9px; right:10px; width:9px; height:9px; border-radius:50%; background:var(--gold); display:none;}
+.noti-fab.has-new .dot{display:block;}
+
+@media(max-width:1180px){
+  /* Панель уведомлений превращается в выдвижную шторку */
+  .notibar{transform:translateX(105%); transition:transform .25s ease; width:min(86vw,340px); box-shadow:-8px 0 30px rgba(0,0,0,.55); z-index:95; padding-top:env(safe-area-inset-top);}
+  .notibar.open{transform:translateX(0);}
+  .noti-close{display:inline-flex !important;}
+  .noti-fab{display:flex;}
+  .content{margin-right:0;}
+  .footer{right:0;}
+}
+@media(max-width:760px){
+  .content{margin-left:0;}
+  .footer{left:0; padding-bottom:calc(10px + env(safe-area-inset-bottom)); padding-left:calc(16px + env(safe-area-inset-left)); padding-right:calc(16px + env(safe-area-inset-right));}
+  .sidebar{position:sticky; top:0; bottom:auto; width:100%; height:auto; flex-direction:row; align-items:center;
+    padding:6px 10px; padding-top:calc(6px + env(safe-area-inset-top)); border-right:none; border-bottom:1px solid var(--line);}
+  .side-brand,.side-label,.side-foot{display:none;}
+  nav{flex-direction:row; flex-wrap:nowrap; overflow-x:auto; overflow-y:hidden; gap:4px; -webkit-overflow-scrolling:touch; scrollbar-width:none;}
+  nav::-webkit-scrollbar{display:none;}
+  nav button{white-space:nowrap; width:auto; padding:10px 13px; min-height:42px; font-size:.92rem;}
+  nav button.active::before{display:none;}
+  .topbar{position:static; padding:10px 14px; gap:8px;}
+  .topbar .stat{font-size:.78rem;}
+  main{padding:12px; padding-left:calc(12px + env(safe-area-inset-left)); padding-right:calc(12px + env(safe-area-inset-right));}
+  .content{padding-bottom:130px;}
+  .footer .date{min-width:0; font-size:.78rem; width:100%; order:-1;}
+  .footer{gap:6px; flex-wrap:nowrap;}
+  .footer .date{white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .footer{flex-wrap:wrap;}
+  .footer .news{display:none;}
+  .footer #save-ind{display:none;}
+  .footer .btn{flex:1; text-align:center; padding:10px 6px;}
+  .footer .btn[title="Сохранения"]{flex:0 0 auto;}
+  .content{padding-bottom:150px;}
+  .btn{padding:10px 14px; min-height:42px;}
+  .btn.sm{padding:8px 11px; min-height:38px; font-size:.8rem;}
+  .row{gap:8px;}
+  .row .acts{width:100%; justify-content:flex-end;}
+  .modal{width:96%; max-height:88vh; padding:16px 14px; border-radius:12px;}
+  .grid2{grid-template-columns:1fr;}
+  .kpi .v{font-size:1.05rem;}
+  table{font-size:.78rem;}
+  th,td{padding:4px 5px;}
+  .noti-fab{bottom:calc(118px + env(safe-area-inset-bottom));}
+  #screen-select{padding:calc(24px + env(safe-area-inset-top)) 14px 24px !important;}
+}
+/* Тач-устройства: убираем hover-эффекты, увеличиваем зоны нажатия */
+@media(hover:none){
+  .club-card:hover{transform:none;}
+  nav button{min-height:42px;}
+}
+</style>
+</head>
+<body>
+
+<div id="screen-select" style="padding:46px 20px; max-width:1100px; margin:0 auto;">
+  <h1 style="color:var(--gold);">⚽ Председатель: Футбольная Империя 2.0</h1>
+  <p style="color:var(--dim); margin-top:8px; line-height:1.5;">Реалистичный менеджмент клуба: ТВ-контракты, трансферные окна, финансовый фэйр-плей, постепенное расширение стадиона. Выберите клуб:</p>
+  <div class="select-club" id="club-list"></div>
+  <div style="margin-top:18px; display:flex; gap:8px; flex-wrap:wrap;">
+    <button class="btn" id="continue-btn" style="display:none;" onclick="UI.continueGame()">▶ Продолжить (автосейв)</button>
+    <button class="btn" onclick="UI.showSaves()">💾 Сохранения</button>
+    <button class="btn" onclick="UI.pickFile()">📂 Загрузить из файла</button>
+  </div>
+  <div id="slot-preview" style="margin-top:14px;"></div>
+</div>
+
+<div id="game-root" style="display:none;">
+  <aside class="sidebar">
+    <div class="side-brand"><span class="spark">⚽</span> Председатель</div>
+    <div class="side-label">Разделы</div>
+    <nav id="nav"></nav>
+    <div class="side-foot">Футбольная Империя 2.0</div>
+  </aside>
+  <div class="content">
+    <div class="topbar" id="topbar"></div>
+    <main id="main"></main>
+  </div>
+  <aside class="notibar" id="notibar">
+    <div class="noti-head">🔔 Уведомления <span class="cnt" id="noti-cnt"></span><button class="noti-close" onclick="UI.toggleNoti()">✕</button></div>
+    <div class="noti-list" id="noti-list"></div>
+  </aside>
+  <button class="noti-fab" id="noti-fab" onclick="UI.toggleNoti()">🔔<span class="dot"></span></button>
+  <div class="footer">
+    <div class="date" id="f-date"></div>
+    <button class="btn gold" onclick="UI.days(1)">▶ День</button>
+    <button class="btn" onclick="UI.days(7)">▶▶ Неделя</button>
+    <button class="btn" onclick="UI.toMatch()">⏩ До матча</button>
+    <button class="btn" onclick="UI.showSaves()" title="Сохранения">💾</button>
+    <span id="save-ind" style="font-size:.72rem; color:var(--dim); min-width:74px;"></span>
+    <div class="news" id="f-news"></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-bg" onclick="if(event.target===this)UI.closeModal()">
+  <div class="modal" id="modal-body"></div>
+</div>
+
+<script>
+"use strict";
+/* =====================================================================
+ * ЯДРО — без единого обращения к DOM. UI отдельно, внизу файла.
+ * ===================================================================== */
+
+// ---------- 1. УТИЛИТЫ / RNG (детерминированный, с сидом) ----------
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function fmtM(v){
+  const s=v<0?'-':''; v=Math.abs(v);
+  if(v>=1e9) return s+'€'+(v/1e9).toFixed(2)+'B';
+  if(v>=1e6) return s+'€'+(v/1e6).toFixed(1)+'M';
+  if(v>=1e3) return s+'€'+(v/1e3).toFixed(0)+'K';
+  return s+'€'+Math.round(v);
+}
+let _rngState=1;
+function setSeed(s){ _rngState=(s>>>0)||1; }
+function rng(){ // mulberry32
+  _rngState|=0; _rngState=_rngState+0x6D2B79F5|0;
+  let t=Math.imul(_rngState^_rngState>>>15,1|_rngState);
+  t=t+Math.imul(t^t>>>7,61|t)^t;
+  return ((t^t>>>14)>>>0)/4294967296;
+}
+const rand=(a,b)=>Math.floor(rng()*(b-a+1))+a;
+const pick=arr=>arr[rand(0,arr.length-1)];
+const chance=p=>rng()*100<p;
+function poisson(lambda){ let L=Math.exp(-lambda),k=0,p=1; do{k++;p*=rng();}while(p>L); return k-1; }
+function lerpTable(tbl,x){
+  if(x<=tbl[0][0]) return tbl[0][1];
+  for(let i=1;i<tbl.length;i++) if(x<=tbl[i][0]){
+    const [x0,y0]=tbl[i-1],[x1,y1]=tbl[i];
+    return y0+(y1-y0)*(x-x0)/(x1-x0);
+  }
+  return tbl[tbl.length-1][1];
+}
+
+// ---------- 2. ВРЕМЯ: единственный источник правды — tick ----------
+const EPOCH=Date.UTC(2026,6,1); // tick 0 = 1 июля 2026
+const DAY=86400000;
+function dateOf(tick){ const t=new Date(EPOCH+tick*DAY); return {d:t.getUTCDate(),m:t.getUTCMonth()+1,y:t.getUTCFullYear(),wd:t.getUTCDay()}; }
+function tickOf(y,m,d){ return Math.round((Date.UTC(y,m-1,d)-EPOCH)/DAY); }
+function nextWeekday(tick,wd){ while(dateOf(tick).wd!==wd) tick++; return tick; }
+const MONTHS_RU=['янв','фев','мар','апр','май','июн','июл','авг','сен','окт','ноя','дек'];
+const WD_RU=['вс','пн','вт','ср','чт','пт','сб'];
+function fmtDate(tick){ const d=dateOf(tick); return `${WD_RU[d.wd]}, ${d.d} ${MONTHS_RU[d.m-1]} ${d.y}`; }
+function isWindow(date){ return date.m===7||date.m===8||date.m===1; } // лето: июль–август, зима: январь
+function seasonYear(season){ return 2025+season; } // сезон 1 → 2026/27
+
+// ---------- 3. СПРАВОЧНИКИ ----------
+const DIV_META=[
+  {name:'Премьер-лига',  tv:100e6, merit:3.2e6, eqPrice:45, str:[66,86], baseOvr:74},
+  {name:'Чемпионшип',    tv:8e6,   merit:0.15e6,eqPrice:28, str:[56,72], baseOvr:64},
+  {name:'Лига 1',        tv:1.7e6, merit:0.05e6,eqPrice:20, str:[47,62], baseOvr:56},
+  {name:'Лига 2',        tv:1.4e6, merit:0.03e6,eqPrice:15, str:[38,54], baseOvr:50},
+];
+const TEAM_NAMES=[
+ ['Олдгейт Юнайтед','Брентвуд Сити','Челтнем Таун','Дрейтон Атлетик','Истфилд Роверс','Фарнборо','Грантэм Юнайтед','Харроуфилд Сити','Ипсфорд Таун','Кенсингтон Альбион','Ланкастер Роверс','Миллфилд Юнайтед','Нортбридж Сити','Окхэмптон Таун','Портфилд Атлетик','Рейвенсворт','Саутмир Юнайтед','Торнбери Сити','Уэстфилд Альбион','Ярборо Таун'],
+ ['Эшфорд Юнайтед','Барнэм Сити','Крофтон Таун','Данвич Атлетик','Элмсфилд Роверс','Фэллоуфилд','Гринвич Таун','Хартфорд Юнайтед','Айвингоу Сити','Кингсвуд Альбион','Лэнгфорд Роверс','Марстон Юнайтед','Нортфилд Сити','Овертон Таун','Пембертон Атлетик','Рейвенсмур','Стэмфорд Юнайтед','Тилбери Сити','Уэверли Альбион','Йоркминстер Таун'],
+ ['Эмберли Таун','Брэмфилд Юнайтед','Черитон Сити','Дорсет Роверс','Элборо Атлетик','Фенвик','Гластонбери Таун','Хаверсток Юнайтед','Илминстер Сити','Келдвик Альбион','Локсли Роверс','Мэнсфорд Юнайтед','Незерфилд Сити','Окхейвен Таун','Пемберли Атлетик','Рейвенсфилд','Стэвертон Юнайтед','Торнфилд Сити','Уэвертон Альбион','Ярфилд Таун'],
+ ['Эшкомб Каунти','Брэмли Таун','Крессуэлл Юнайтед','Данфорд Сити','Элтэм Роверс','Фарнэм Атлетик','Гринвич Каунти','Хартли Юнайтед','Айвертон Таун','Кенсдейл Альбион','Локсфилд Роверс','Мертон Юнайтед','Норфилд Сити','Овербридж Таун','Пемброк Атлетик','Рейвенсдейл','Стэмфорд Каунти','Тилфилд Сити','Уэверли Юнайтед','Йоркфилд Таун'],
+];
+const EURO_NAMES=['Мадригал','Барселетта','Баварон','Ювентина','Пари Сен-Луи','Аяксмер','Бенфикор','Портунья','Интернova','Миланво','Дортхайм','Лейпцron','Севильяно','Атлетико Дель Соль','Наполитано','Лионесс','Монакко','Брюггер','Зальцбергер','Галатамар','Фейенрод','Спортинг Лиссбон','Олимпиакport','Селтхарт'];
+const FIRST=['Джек','Гарри','Оливер','Лукас','Уго','Энцо','Макс','Пауль','Габриэл','Матеус','Сантьяго','Тиаго','Лео','Франко','Даан','Сем','Хавьер','Серхио','Давид','Натан','Бен','Питер','Карло','Андреа','Мика','Юрген','Томас','Эмиль','Адам','Виктор'];
+const LAST=['Смит','Джонс','Браун','Мартен','Бернар','Пети','Мюллер','Шмидт','Фишер','Силва','Сантос','Соуза','Гонсалес','Гомес','Росси','Феррари','Эспозито','де Йонг','Янсен','ван дер Берг','Гарсия','Родригес','Фернандес','Уильямс','Тейлор','Кларк','Веласкес','Моретти','Линдгрен','Ковач'];
+const POS_ORDER={GK:0,DF:1,MF:2,FW:3};
+const POS_RU={GK:'ВР',DF:'ЗЩ',MF:'ПЗ',FW:'НП'};
+
+// Реалистичная кривая стоимости (€M по OVR), затем возраст/позиция/потенциал
+const VALUE_TBL=[[40,0.05],[50,0.3],[55,0.8],[60,1.8],[65,4.5],[70,10],[75,22],[80,45],[85,80],[88,115],[91,160],[95,220],[99,300]];
+function playerValue(p){
+  let v=lerpTable(VALUE_TBL,p.ovr)*1e6;
+  const a=p.age;
+  v*=a<=18?1.25:a<=21?1.35:a<=24?1.25:a<=27?1.0:a<=29?0.85:a<=31?0.55:a<=33?0.32:0.15;
+  v*={GK:0.7,DF:0.9,MF:1.0,FW:1.1}[p.pos];
+  // Премия за потенциал: для подростков сильно дисконтируется — никто не платит
+  // десятки миллионов за 15-летнего, каким бы талантом он ни был
+  if(a<=22&&p.pot>p.ovr){
+    const ageK=a<=16?0.12:a<=17?0.2:a<=18?0.35:a<=19?0.55:a<=20?0.75:1.0;
+    v+=Math.min(25e6,(p.pot-p.ovr)*0.7e6*ageK);
+  }
+  if(p.traits&&p.traits.includes('fan')) v*=1.1;
+  return Math.max(25000,Math.round(v));
+}
+// Реалистичная недельная зарплата по OVR (ПЛ-середняк ~€80M/год ведомость)
+function wageOf(ovr){ return Math.max(700, Math.round(500+Math.pow(Math.max(0,ovr-50),3)*5)); }
+
+// ---------- 4. ФИНАНСОВЫЙ ШЛЮЗ: все деньги проходят здесь ----------
+const FIN_CATS={ticket:'Билеты и матчдэй',tv:'ТВ-контракт',sponsor:'Спонсоры',prize:'Призовые',transfer_in:'Продажа игроков',euro:'Еврокубки',other_in:'Прочее',
+wages:'Зарплаты игроков',staff:'Персонал и скауты',stadium_op:'Содержание стадиона',academy_op:'Академия',transfer_out:'Покупка игроков',construction:'Строительство',interest:'Проценты по кредиту',fine:'Штрафы',other_out:'Прочие расходы'};
+function fin(S,amt,cat,note){
+  if(!isFinite(amt)) throw new Error('fin(): не число — '+cat+' '+note);
+  amt=Math.round(amt);
+  S.money+=amt;
+  const f=S.fin;
+  if(amt>=0){ f.month.inc+=amt; f.season.inc+=amt; } else { f.month.exp-=amt; f.season.exp-=amt; }
+  f.byCat[cat]=(f.byCat[cat]||0)+amt;
+  f.ledger.unshift({tick:S.tick,cat,amt,note:note||''});
+  if(f.ledger.length>80) f.ledger.length=80;
+}
+function news(S,txt){ S.news.unshift({tick:S.tick,txt}); if(S.news.length>200)S.news.length=200; }
+
+// ---------- 5. ЕДИНАЯ МОДЕЛЬ ИГРОКА ----------
+// Специальные таланты (как в FC Mobile): дают игровые бонусы
+const TRAITS={
+  sniper:{ic:'🎯',nm:'Снайпер',ds:'Хладнокровен в штрафной: +2 к эффективному OVR (нападающий)',pos:['FW'],eff:2},
+  wall:  {ic:'🧱',nm:'Стена',ds:'Непробиваем: +2 к эффективному OVR (вратарь/защитник)',pos:['GK','DF'],eff:2},
+  maestro:{ic:'🧠',nm:'Плеймейкер',ds:'Видит всё поле: +2 к эффективному OVR (полузащитник)',pos:['MF'],eff:2},
+  speed: {ic:'⚡',nm:'Реактивный',ds:'Взрывная скорость: +1 к эффективному OVR',pos:null,eff:1},
+  engine:{ic:'🔋',nm:'Мотор',ds:'Неутомим все 90 минут: +1 к эффективному OVR',pos:null,eff:1},
+  leader:{ic:'👑',nm:'Лидер',ds:'Капитанский характер: +1 к силе команды, когда выходит в старте (макс. 2 лидера)',pos:null,eff:0},
+  iron:  {ic:'💪',nm:'Железный',ds:'Травмируется втрое реже обычного',pos:null,eff:0},
+  wonder:{ic:'🚀',nm:'Вундеркинд',ds:'Развивается заметно быстрее сверстников',pos:null,eff:0},
+  fan:   {ic:'🌟',nm:'Любимец публики',ds:'+3% посещаемости домашних матчей, +10% к стоимости',pos:null,eff:0},
+  clutch:{ic:'🎭',nm:'Большие матчи',ds:'+2 к эффективному OVR в кубке и еврокубках',pos:null,eff:0},
+};
+function rollTraits(p){
+  const t=[];
+  if(p.age<=19&&p.pot-p.ovr>=12&&chance(45)) t.push('wonder');
+  let n=chance(10)?2:chance(35)?1:0;
+  let guard=0;
+  while(n>0&&guard++<12){
+    const k=pick(Object.keys(TRAITS).filter(x=>x!=='wonder'));
+    const tr=TRAITS[k];
+    if(t.includes(k)) continue;
+    if(tr.pos&&!tr.pos.includes(p.pos)) continue;
+    t.push(k); n--;
+  }
+  return t;
+}
+function effOvr(p,comp){ // эффективный OVR с учётом талантов; comp: 'league'|'cup'|'euro'
+  let e=p.ovr;
+  if(p.traits) for(const k of p.traits){
+    const tr=TRAITS[k]; if(!tr) continue;
+    if(tr.eff&&(!tr.pos||tr.pos.includes(p.pos))) e+=tr.eff;
+    if(k==='clutch'&&comp&&comp!=='league') e+=2;
+  }
+  return e;
+}
+function weightedPick(arr,w){
+  const tot=w.reduce((a,b)=>a+b,0);
+  if(tot<=0) return arr[0]||null;
+  let r=rng()*tot;
+  for(let i=0;i<arr.length;i++){ r-=w[i]; if(r<=0) return arr[i]; }
+  return arr[arr.length-1];
+}
+function blankSStats(){ return {apps:0,goals:0,assists:0}; }
+function recordTeamMatch(S,myG){ // сезонная статистика игроков: матчи, голы, ассисты
+  const xi=healthyXI(S);
+  for(const p of xi){ if(!p.sstats)p.sstats=blankSStats(); p.sstats.apps++; }
+  for(let i=0;i<myG;i++){
+    const scorer=weightedPick(xi,xi.map(p=>p.pos==='FW'?6:p.pos==='MF'?3:p.pos==='DF'?1:0));
+    if(scorer) scorer.sstats.goals++;
+    if(chance(70)){
+      const rest=xi.filter(x=>x!==scorer);
+      const a=weightedPick(rest,rest.map(p=>p.pos==='MF'?4:p.pos==='FW'?3:p.pos==='DF'?1:0));
+      if(a) a.sstats.assists++;
+    }
+  }
+}
+function createPlayer(S,o){
+  const ovr=clamp(Math.round(o.ovr),30,97);
+  const pot=clamp(Math.round(o.pot??ovr+rand(0,4)),ovr,99);
+  const p={
+    id:S.nextId++,
+    name:o.name||pick(FIRST)+' '+pick(LAST),
+    age:o.age??rand(19,32),
+    pos:o.pos||pick(['GK','DF','DF','MF','MF','FW']),
+    ovr, pot,
+    contract:{wage:o.wage??wageOf(ovr), years:o.years??rand(2,4)},
+    injuryUntil:0,
+    loc:o.loc||'squad',           // squad | market | academy | scoutlist
+    meta:{youth:!!o.youth, scouted:!!o.scouted, potSeen:o.potSeen??pot},
+    sstats:blankSStats(),
+  };
+  p.traits=o.traits||rollTraits(p);
+  p.value=playerValue(p);
+  return p;
+}
+function youthStartOvr(pot,age){ // реалистичный стартовый OVR молодого
+  return clamp(Math.round(pot*0.62+(age-14)*3+rand(-3,3)), 42+(age-14)*2, 78);
+}
+
+// ---------- 6. СОСТАВ И ФОРМАЦИЯ ----------
+// Минимальная тактическая схема: 1 ВР, 3 ЗЩ, 2 ПЗ, 1 НП. Дыры в схеме = штраф к силе.
+const FORMATION_MIN={GK:1,DF:3,MF:2,FW:1};
+function healthyXI(S){
+  // Сначала закрываем обязательные позиции лучшими профильными игроками, потом добираем лучших
+  const fit=S.squad.filter(p=>p.injuryUntil<=S.tick).sort((a,b)=>b.ovr-a.ovr);
+  const out=[], used=new Set();
+  for(const pos of ['GK','DF','MF','FW']){
+    let need=FORMATION_MIN[pos];
+    for(const p of fit){ if(need<=0)break; if(p.pos===pos&&!used.has(p.id)){ out.push(p); used.add(p.id); need--; } }
+  }
+  for(const p of fit){ if(out.length>=11)break; if(!used.has(p.id)){ out.push(p); used.add(p.id); } }
+  return out;
+}
+function formationGaps(S){
+  // Сколько профильных игроков не хватает до минимальной схемы (по здоровым)
+  const fit=S.squad.filter(p=>p.injuryUntil<=S.tick);
+  const gaps={};
+  let total=0;
+  for(const pos of ['GK','DF','MF','FW']){
+    const have=fit.filter(p=>p.pos===pos).length;
+    const missing=Math.max(0,FORMATION_MIN[pos]-have);
+    if(missing>0) gaps[pos]=missing;
+    total+=missing;
+  }
+  return {gaps,total};
+}
+function teamStrength(S,comp){
+  const xi=healthyXI(S);
+  if(!xi.length) return 30;
+  const avg=xi.reduce((s,p)=>s+effOvr(p,comp),0)/xi.length;
+  const coach=S.staff.coach?S.staff.coach.skill:50;
+  const fg=formationGaps(S);
+  // Штрафы: нет вратаря — катастрофа (−12), прочие дыры — по −4
+  let penalty=0;
+  if(fg.gaps.GK) penalty+=12*fg.gaps.GK;
+  penalty+=4*((fg.total||0)-(fg.gaps.GK||0));
+  // Лидеры в старте: до +2 к силе
+  const leaders=Math.min(2,xi.filter(p=>p.traits&&p.traits.includes('leader')).length);
+  return clamp(Math.round(avg*0.94+coach*0.08+leaders-(xi.length<11?(11-xi.length)*2:0)-penalty),22,96);
+}
+function weeklyWageBill(S){
+  let w=S.squad.reduce((s,p)=>s+p.contract.wage,0);
+  w+=S.loans.reduce((s,l)=>s+Math.round(l.p.contract.wage*0.3),0); // арендатор платит 70%
+  if(S.staff.coach)w+=S.staff.coach.wage;
+  w+=S.scouts.reduce((s,sc)=>s+sc.wage,0);
+  return w;
+}
+
+// ---------- 7. МАТЧЕВЫЙ ДВИЖОК (чистая функция) ----------
+function simMatch(hs,as){
+  const xh=clamp(1.35*Math.pow(1.115,(hs+3.5-as)/3),0.15,4.5);
+  const xa=clamp(1.35*Math.pow(1.115,(as-hs-3.5)/3),0.15,4.5);
+  return {hg:poisson(xh),ag:poisson(xa),xh:+xh.toFixed(2),xa:+xa.toFixed(2)};
+}
+// Текстовая трансляция: раскладываем счёт по «минутам» с драматургией
+function buildCommentary(S,homeName,awayName,m,myIsHome){
+  const ev=[];
+  const mins=new Set();
+  const uniqMin=()=>{ let t; do{ t=rand(2,93); }while(mins.has(t)); mins.add(t); return t; };
+  const myXI=healthyXI(S);
+  const scorerOf=side=>{
+    const mine=(side==='h')===myIsHome;
+    if(mine&&myXI.length){
+      const att=myXI.filter(p=>p.pos==='FW'||p.pos==='MF');
+      return (att.length?pick(att):pick(myXI)).name;
+    }
+    return pick(FIRST)+' '+pick(LAST);
+  };
+  for(let i=0;i<m.hg;i++) ev.push({min:uniqMin(),type:'goal',side:'h',who:scorerOf('h')});
+  for(let i=0;i<m.ag;i++) ev.push({min:uniqMin(),type:'goal',side:'a',who:scorerOf('a')});
+  // Антураж: моменты, карточки, сэйвы
+  const extra=rand(3,5);
+  const flavor=['chance','chance','save','card','post'];
+  for(let i=0;i<extra;i++) ev.push({min:uniqMin(),type:pick(flavor),side:chance(50)?'h':'a',who:pick(FIRST)+' '+pick(LAST)});
+  ev.sort((a,b)=>a.min-b.min);
+  let h=0,a=0;
+  const lines=[{min:0,txt:`⚽ Стартовый свисток! ${homeName} — ${awayName}.`}];
+  for(const e of ev){
+    const team=e.side==='h'?homeName:awayName;
+    if(e.type==='goal'){
+      if(e.side==='h')h++; else a++;
+      lines.push({min:e.min,txt:`⚽ ГОЛ! ${e.who} (${team}). Счёт ${h}:${a}.`});
+    }
+    else if(e.type==='chance') lines.push({min:e.min,txt:`🔥 Опасный момент у ворот — ${team} прощает соперника!`});
+    else if(e.type==='save') lines.push({min:e.min,txt:`🧤 Сэйв! Вратарь ${e.side==='h'?awayName:homeName} спасает после удара в упор.`});
+    else if(e.type==='card') lines.push({min:e.min,txt:`🟨 Жёлтая карточка: ${e.who} (${team}) за грубый подкат.`});
+    else lines.push({min:e.min,txt:`🥅 Штанга! ${team} был в сантиметрах от гола.`});
+  }
+  lines.push({min:90,txt:`🏁 Финальный свисток: ${homeName} ${m.hg}:${m.ag} ${awayName} (xG ${m.xh} — ${m.xa}).`});
+  return lines;
+}
+
+// ---------- 8. ЛИГА: настоящий round-robin (алгоритм Бергера) ----------
+function bergerPairs(round,n){ // n чётное; rounds 0..2(n-1)-1, каждый матч дома и в гостях
+  const r=round%(n-1), second=round>=(n-1), pairs=[];
+  pairs.push(r%2===0?[r%(n-1),n-1]:[n-1,r%(n-1)]);
+  for(let i=1;i<n/2;i++){
+    const a=(r+i)%(n-1), b=(r-i+(n-1))%(n-1);
+    pairs.push(i%2===0?[a,b]:[b,a]);
+  }
+  return second?pairs.map(([h,a])=>[a,h]):pairs;
+}
+function makeTeam(name,str,isPlayer){ return {name,str,isPlayer:!!isPlayer,P:0,W:0,D:0,L:0,GF:0,GA:0,Pts:0}; }
+function resetTable(t){ t.P=t.W=t.D=t.L=t.GF=t.GA=t.Pts=0; }
+function sortedTable(div){ return div.slice().sort((a,b)=>b.Pts-a.Pts||(b.GF-b.GA)-(a.GF-a.GA)||b.GF-a.GF); }
+function myPos(S){ const t=sortedTable(S.league.divs[S.league.div]); return t.findIndex(x=>x.isPlayer)+1; }
+
+// ---------- 9. ПЛАНИРОВЩИК: очередь событий по tick (бинарная вставка, O(log N) поиск позиции) ----------
+function schedule(S,tick,type,data){
+  const ev={tick,type,data:data||{}};
+  let lo=0,hi=S.schedule.length;
+  while(lo<hi){ const mid=(lo+hi)>>1; if(S.schedule[mid].tick<=tick)lo=mid+1; else hi=mid; }
+  S.schedule.splice(lo,0,ev);
+}
+function processSchedule(S){
+  while(S.schedule.length&&S.schedule[0].tick<=S.tick){
+    const ev=S.schedule.shift();
+    HANDLERS[ev.type](S,ev);
+  }
+}
+
+// ---------- 10. СЕЗОН: старт и финиш ----------
+function generateSeasonFixtures(S){
+  const y=seasonYear(S.season);
+  const t0=nextWeekday(tickOf(y,8,2),6); // первая суббота августа
+  S.league.rounds=[];
+  for(let r=0;r<38;r++){
+    const t=t0+r*7;
+    S.league.rounds.push({tick:t,r,played:false});
+    schedule(S,t,'league:round',{r});
+  }
+  schedule(S,tickOf(y+1,6,5),'season:end',{});
+}
+function boardTarget(S){
+  // Ожидание совета: место согласно силе состава относительно дивизиона (с амбициями чуть выше)
+  const div=S.league.divs[S.league.div];
+  const ms=teamStrength(S);
+  const stronger=div.filter(t=>!t.isPlayer&&t.str>ms-1).length;
+  return clamp(stronger,1,17);
+}
+function seasonStart(S,first){
+  if(!first){
+    S.season++;
+    // Возврат игроков из аренды (1 июля)
+    for(const l of S.loans){
+      const p=l.p;
+      if(p.age<=22&&p.ovr<p.pot){ const g=rand(1,3); p.ovr=clamp(p.ovr+g,30,p.pot); news(S,`↩️ ${p.name} вернулся из «${l.club}» заметно прибавив: OVR +${g}.`); }
+      else news(S,`↩️ ${p.name} вернулся из аренды («${l.club}»).`);
+      p.value=playerValue(p);
+      S.squad.push(p);
+    }
+    S.loans=[];
+    // Арендованные нами уходят домой
+    const goingBack=S.squad.filter(p=>p.meta.loanedIn);
+    for(const p of goingBack){ S.squad.splice(S.squad.indexOf(p),1); news(S,`↩️ Аренда ${p.name} завершена — игрок вернулся в свой клуб.`); }
+    // Возраст, контракты, уходы — всё 1 июля
+    const leaving=[];
+    for(const p of S.squad){
+      p.age++;
+      if(p.age>=34){p.ovr=clamp(p.ovr-2,30,99);} else if(p.age>=31){p.ovr=clamp(p.ovr-1,30,99);}
+      p.contract.years--;
+      if(p.contract.years<=0) leaving.push(p);
+      p.lastStats=p.sstats; p.sstats=blankSStats(); // архив сезонной статистики
+      p.value=playerValue(p);
+    }
+    for(const p of leaving){
+      S.squad.splice(S.squad.indexOf(p),1);
+      news(S,`📤 ${p.name} (OVR ${p.ovr}) ушёл свободным агентом — контракт истёк.`);
+    }
+    for(const yp of S.academy.youth){ yp.age++; yp.value=playerValue(yp); }
+    for(const sp of S.sponsors.slots){
+      if(sp.deal){ sp.deal.years--; if(sp.deal.years<=0){ news(S,`📄 Спонсорский контракт «${sp.deal.name}» (${sp.label}) завершён.`); sp.deal=null; } }
+    }
+  }
+  // Доукомплектование: совет не позволит остаться без состава
+  // Сначала закрываем дыры в схеме (совет не выпустит команду без вратаря),
+  // потом добираем до минимальной глубины
+  let guard=0;
+  while(guard++<20){
+    const fg=formationGaps(S);
+    const needPos=Object.keys(fg.gaps)[0];
+    if(!needPos&&S.squad.length>=16) break;
+    const base=DIV_META[S.league.div].baseOvr;
+    const p=createPlayer(S,{pos:needPos||undefined,ovr:base-rand(2,6),age:rand(22,29),years:2});
+    S.squad.push(p);
+    news(S,`✍️ Свободный агент ${p.name} (${POS_RU[p.pos]}, OVR ${p.ovr}) подписан ${needPos?'— закрыта дыра в схеме':'для глубины состава'}.`);
+  }
+  // Академия: ежегодный набор
+  academyIntake(S);
+  // Спонсорские предложения на свободные слоты
+  refreshSponsorOffers(S);
+  // Календарь лиги
+  generateSeasonFixtures(S);
+  // Кубок страны: жеребьёвка и расписание
+  {
+    const y=seasonYear(S.season);
+    S.cup={alive:true,stageIdx:0,history:[]};
+    CUP_STAGES.forEach((st,i)=>schedule(S,nextWeekday(tickOf(st.ny?y+1:y,st.m,st.d),st.wd),'cup:round',{idx:i}));
+  }
+  // Цель совета на сезон
+  S.board.target=boardTarget(S);
+  S.board.warned30=false; S.board.warned15=false;
+  news(S,`🎯 Совет директоров ожидает: не ниже ${S.board.target}-го места в ${DIV_META[S.league.div].name}.`);
+  S.league.myIdx=S.league.divs[S.league.div].findIndex(t=>t.isPlayer);
+  // Еврокубки
+  if(S.euro.pending){ setupEuro(S,S.euro.pending); S.euro.pending=null; }
+  else S.euro.comp=null;
+  S.stats={attSum:0,attN:0,best:null};
+  S.flags.banThisSummer=S.flags.banNextSummer; S.flags.banNextSummer=false;
+  if(S.flags.banThisSummer) news(S,'🚫 ФФП: действует запрет на регистрацию новых игроков этим летом!');
+  news(S,`📢 Сезон ${seasonYear(S.season)}/${(seasonYear(S.season)+1)%100} стартует! Первый тур — начало августа.`);
+}
+function seasonEnd(S){
+  const L=S.league, meta=DIV_META[L.div];
+  const table=sortedTable(L.divs[L.div]);
+  const pos=table.findIndex(t=>t.isPlayer)+1;
+  // Призовые за место (merit) — реалистичная шкала
+  const merit=Math.round((L.divs[L.div].length+1-pos)*meta.merit);
+  fin(S,merit,'prize',`Призовые за ${pos}-е место`);
+  // Спонсорские бонусы за результат
+  paySponsorBonuses(S,{
+    survive: pos<=17,
+    top6: pos<=6,
+    title: pos===1,
+    euroq: L.div===0&&pos<=6,
+    cupwin: !!(S.cup&&S.cup.history.length&&S.cup.history[S.cup.history.length-1].won&&S.cup.history[S.cup.history.length-1].stage==='ФИНАЛ КУБКА'),
+  });
+  // Запись в историю клуба
+  S.history.push({
+    season:seasonYear(S.season), div:L.div, divName:meta.name, pos,
+    pts:table[pos-1]?table[pos-1].Pts:0, w:table[pos-1]?table[pos-1].W:0, d:table[pos-1]?table[pos-1].D:0, l:table[pos-1]?table[pos-1].L:0,
+    gf:table[pos-1]?table[pos-1].GF:0, ga:table[pos-1]?table[pos-1].GA:0,
+    cup:S.cup?(S.cup.history.length&&S.cup.history[S.cup.history.length-1].won&&S.cup.history[S.cup.history.length-1].stage==='ФИНАЛ КУБКА'?'🏆 Победа':S.cup.history.length?'выбыли: '+S.cup.history[S.cup.history.length-1].stage:'—'):'—',
+    euro:S.euro.comp?EURO_META[S.euro.comp].name+(S.euro.stage==='champion'?' 🏆':S.euro.stage==='final'?' (финал)':S.euro.stage==='sf'?' (1/2)':S.euro.stage==='qf'?' (1/4)':S.euro.stage==='r16'?' (1/8)':' (группа)'):'—',
+    money:S.money, net:S.fin.season.inc-S.fin.season.exp,
+    avgAtt:S.stats.attN?Math.round(S.stats.attSum/S.stats.attN):0,
+  });
+  if(pos===1){
+    S.trophies.push({name:meta.name,year:seasonYear(S.season)});
+    S.brand=clamp(S.brand+6,0,100); S.rep=clamp(S.rep+5,0,100); S.attDemand*=1.07;
+    S.board.conf=clamp(S.board.conf+20,0,100);
+    news(S,`🏆 ЧЕМПИОНСТВО! ${S.name} выигрывает ${meta.name}! Призовые ${fmtM(merit)}.`);
+  } else news(S,`📊 Сезон завершён: ${pos}-е место в ${meta.name}. Призовые ${fmtM(merit)}.`);
+  // Вердикт совета по итогам сезона
+  if(pos<=S.board.target){ S.board.conf=clamp(S.board.conf+10,0,100); news(S,`👔 Совет доволен: цель (топ-${S.board.target}) выполнена. Доверие укрепилось.`); }
+  else if(pos-S.board.target>=6){ S.board.conf=clamp(S.board.conf-18,0,100); news(S,`👔 Провал сезона: ${pos}-е место вместо топ-${S.board.target}. Доверие совета серьёзно подорвано.`); }
+  else { S.board.conf=clamp(S.board.conf-7,0,100); news(S,`👔 Совет разочарован: цель не достигнута (${pos}-е место).`); }
+  if(S.board.conf<=0) fired(S,`Совет директоров уволил вас по итогам сезона: ${pos}-е место при цели топ-${S.board.target}.`);
+  // Еврокубковая квалификация (только из Премьер-лиги)
+  if(L.div===0){
+    if(pos<=4){S.euro.pending='CL'; news(S,'⭐ Клуб квалифицировался в Лигу чемпионов!');}
+    else if(pos===5){S.euro.pending='EL'; news(S,'🟠 Клуб квалифицировался в Лигу Европы!');}
+    else if(pos===6){S.euro.pending='ECL'; news(S,'🟢 Клуб квалифицировался в Лигу конференций!');}
+  }
+  // Повышения/вылеты во всех дивизионах (топ-3 / низ-3)
+  const sorted=L.divs.map(d=>sortedTable(d));
+  const newDivs=[[],[],[],[]];
+  for(let d=0;d<4;d++){
+    const t=sorted[d];
+    const stay=t.slice(d===0?0:3, d===3?t.length:17);
+    newDivs[d].push(...stay);
+    if(d>0) newDivs[d-1].push(...t.slice(0,3));
+    if(d<3) newDivs[d+1].push(...t.slice(17));
+  }
+  const oldDiv=L.div;
+  L.divs=newDivs;
+  L.div=newDivs.findIndex(d=>d.some(t=>t.isPlayer));
+  if(L.div<oldDiv){ S.attDemand*=1.18; S.brand=clamp(S.brand+4,0,100); S.board.conf=clamp(S.board.conf+25,0,100); news(S,`🎉 ПОВЫШЕНИЕ! ${S.name} выходит в ${DIV_META[L.div].name}!`); }
+  if(L.div>oldDiv){ S.attDemand*=0.85; S.brand=clamp(S.brand-3,0,100); S.board.conf=clamp(S.board.conf-20,0,100); news(S,`😢 Вылет. Следующий сезон — в ${DIV_META[L.div].name}.`);
+    if(S.board.conf<=0) fired(S,'Вылет из дивизиона стал последней каплей — совет директоров указал вам на дверь.'); }
+  // Сброс таблиц + дрейф силы ИИ-команд
+  for(let d=0;d<4;d++) for(const t of L.divs[d]){
+    resetTable(t);
+    if(!t.isPlayer) t.str=clamp(t.str+rand(-2,2),DIV_META[d].str[0]-3,DIV_META[d].str[1]+3);
+  }
+  // ФФП: контроль убытков за 3 сезона
+  const net=S.fin.season.inc-S.fin.season.exp;
+  S.fin.ffp.push(net); if(S.fin.ffp.length>3)S.fin.ffp.shift();
+  const loss3=S.fin.ffp.reduce((a,b)=>a+b,0);
+  if(loss3<-80e6){
+    fin(S,-20e6,'fine','Штраф ФФП');
+    S.flags.banNextSummer=true; S.rep=clamp(S.rep-10,0,100);
+    news(S,`⚖️ ФФП: убытки ${fmtM(loss3)} за 3 сезона. Штраф €20M и запрет на трансферы следующим летом!`);
+  }
+  S.fin.season={inc:0,exp:0};
+  schedule(S,tickOf(seasonYear(S.season)+1,7,1),'season:start',{});
+}
+
+// ---------- 11. МАТЧДЭЙ ЛИГИ ----------
+function playLeagueRound(S,r){
+  const L=S.league;
+  for(let d=0;d<4;d++){
+    const div=L.divs[d];
+    for(const [hi,ai] of bergerPairs(r,20)){
+      const H=div[hi],A=div[ai];
+      let hs=H.str,as=A.str;
+      if(H.isPlayer)hs=teamStrength(S);
+      if(A.isPlayer)as=teamStrength(S);
+      const m=simMatch(hs+rand(-2,2),as+rand(-2,2));
+      applyResult(H,A,m);
+      if(H.isPlayer||A.isPlayer) afterMyMatch(S,H,A,m,H.isPlayer);
+    }
+  }
+  const round=L.rounds.find(x=>x.r===r); if(round)round.played=true;
+}
+function applyResult(H,A,m){
+  H.P++;A.P++; H.GF+=m.hg;H.GA+=m.ag; A.GF+=m.ag;A.GA+=m.hg;
+  if(m.hg>m.ag){H.W++;A.L++;H.Pts+=3;}
+  else if(m.hg<m.ag){A.W++;H.L++;A.Pts+=3;}
+  else {H.D++;A.D++;H.Pts++;A.Pts++;}
+}
+function afterMyMatch(S,H,A,m,iAmHome){
+  const myG=iAmHome?m.hg:m.ag, opG=iAmHome?m.ag:m.hg;
+  const opp=iAmHome?A.name:H.name;
+  const res=myG>opG?'П':myG<opG?'Пр':'Н';
+  // Посещаемость и матчдэй-доход (только дома)
+  if(iAmHome) homeGate(S,1.0);
+  // Динамика интереса фанатов и бренда
+  if(myG>opG){ S.attDemand*=1.004; S.brand=clamp(S.brand+0.25,0,100); }
+  else if(myG<opG){ S.attDemand*=0.998; S.brand=clamp(S.brand-0.15,0,100); }
+  else S.attDemand*=1.001;
+  S.attDemand=clamp(S.attDemand,1200,140000);
+  // Статистика игроков (матчи/голы/ассисты) — до травм
+  recordTeamMatch(S,myG);
+  // Травмы («железные» игроки страдают втрое реже)
+  for(const p of healthyXI(S)) if(chance(p.traits&&p.traits.includes('iron')?0.55:1.6)){
+    p.injuryUntil=S.tick+rand(7,32);
+    news(S,`🚑 ${p.name} травмирован, пропустит ~${Math.round((p.injuryUntil-S.tick)/7)} нед.`);
+  }
+  S.lastMatch={opp,myG,opG,home:iAmHome,comp:DIV_META[S.league.div].name,
+    commentary:buildCommentary(S,iAmHome?S.name:opp,iAmHome?opp:S.name,m,iAmHome)};
+  news(S,`${myG>opG?'✅':myG<opG?'❌':'➖'} ${iAmHome?S.name:opp} ${m.hg}:${m.ag} ${iAmHome?opp:S.name} (xG ${m.xh}–${m.xa})`);
+}
+function homeGate(S,priceMult){
+  const st=S.stadium, eq=DIV_META[S.league.div].eqPrice;
+  const price=st.ticketPrice*priceMult;
+  const pf=clamp(1.45-0.45*(price/eq),0.3,1.2); // эластичность спроса по цене
+  const fanBoost=1+0.03*Math.min(2,S.squad.filter(p=>p.traits&&p.traits.includes('fan')&&p.injuryUntil<=S.tick).length);
+  const att=Math.min(st.capacity,Math.round(S.attDemand*pf*fanBoost*(0.92+rng()*0.16)));
+  const perHead=3+st.fac.food*2.2+st.fac.megastore*2.8+st.fac.parking*0.8+st.fac.museum*0.5;
+  const gate=Math.round(att*price), extra=Math.round(att*perHead);
+  fin(S,gate,'ticket',`Билеты, ${att.toLocaleString('ru')} зрителей`);
+  fin(S,extra,'ticket','Еда/мерч/парковка в день матча');
+  S.stats.attSum+=att; S.stats.attN++;
+  news(S,`🎟️ Домашний матч: ${att.toLocaleString('ru')} зрителей, выручка ${fmtM(gate+extra)} (билеты + матчдэй).`);
+  return att;
+}
+
+// ---------- 12. ТРАНСФЕРНЫЙ РЫНОК (окна — как в жизни) ----------
+function refreshMarket(S){
+  const base=DIV_META[S.league.div].baseOvr;
+  const pool=[];
+  for(let i=0;i<6;i++) pool.push(createPlayer(S,{ovr:base+rand(2,9),age:rand(23,29),loc:'market'}));
+  for(let i=0;i<5;i++) pool.push(createPlayer(S,{ovr:base+rand(-5,3),age:rand(20,31),loc:'market'}));
+  for(let i=0;i<4;i++){ // молодёжь с потенциалом
+    const pot=base+rand(4,16), age=rand(17,21);
+    pool.push(createPlayer(S,{ovr:youthStartOvr(pot,age),pot,age,loc:'market',youth:true}));
+  }
+  // Сохраняем находки скаутов
+  S.market.pool=S.market.pool.filter(p=>p.meta.scouted).concat(pool);
+  S.market.lastRefresh=S.tick;
+}
+function buyPlayer(S,id){
+  const p=S.market.pool.find(x=>x.id===id);
+  if(!p) return 'Игрок уже недоступен';
+  const d=dateOf(S.tick);
+  if(!isWindow(d)) return 'Трансферное окно закрыто (июль–август и январь)';
+  if(S.flags.banThisSummer&&(d.m===7||d.m===8)) return 'ФФП-запрет: этим летом покупки запрещены';
+  if(S.squad.length>=30) return 'Состав полон (макс. 30)';
+  const fee=Math.round(p.value*(p.meta.scouted?0.85:1.0)*1.05); // +5% агентам
+  if(S.money<fee) return 'Недостаточно средств: нужно '+fmtM(fee);
+  fin(S,-fee,'transfer_out',`Трансфер: ${p.name}`);
+  S.market.pool.splice(S.market.pool.indexOf(p),1);
+  p.loc='squad';
+  p.contract={wage:Math.round(wageOf(p.ovr)*1.12),years:rand(3,5)};
+  S.squad.push(p);
+  news(S,`✍️ ${p.name} (OVR ${p.ovr}) куплен за ${fmtM(fee)}. Зарплата ${fmtM(p.contract.wage)}/нед.`);
+  return null;
+}
+function sellPlayer(S,id){
+  const p=S.squad.find(x=>x.id===id);
+  if(!p) return 'Игрок не найден';
+  if(!isWindow(dateOf(S.tick))) return 'Продажи — только в трансферное окно';
+  if(S.squad.length<=14) return 'Нельзя: останется меньше 14 игроков';
+  const fee=Math.round(p.value*(0.88+rng()*0.18));
+  S.squad.splice(S.squad.indexOf(p),1);
+  fin(S,fee,'transfer_in',`Продажа: ${p.name}`);
+  news(S,`💰 ${p.name} продан за ${fmtM(fee)}.`);
+  return null;
+}
+function renewContract(S,id){
+  const p=S.squad.find(x=>x.id===id);
+  if(!p) return 'Не найден';
+  const wage=Math.round(wageOf(p.ovr)*1.08), bonus=wage*8;
+  if(S.money<bonus) return 'Нужен подписной бонус '+fmtM(bonus);
+  fin(S,-bonus,'wages',`Подписной бонус: ${p.name}`);
+  p.contract={wage,years:p.contract.years+rand(2,3)};
+  news(S,`📝 ${p.name} продлил контракт: ${fmtM(wage)}/нед на ${p.contract.years} г.`);
+  return null;
+}
+
+// ---------- 13. СКАУТЫ ----------
+const SCOUT_TIERS=[
+  {tier:'Региональный', wage:2000, skill:42, pot:[58,76]},
+  {tier:'Национальный', wage:6000, skill:65, pot:[66,86]},
+  {tier:'Международный',wage:14000,skill:85, pot:[72,94]},
+];
+function hireScout(S,tierIdx){
+  if(S.scouts.length>=3) return 'Максимум 3 скаута';
+  const t=SCOUT_TIERS[tierIdx];
+  S.scouts.push({name:pick(FIRST)+' '+pick(LAST),...t,nextFind:S.tick+rand(10,20)});
+  news(S,`🔍 Нанят ${t.tier.toLowerCase()} скаут (${fmtM(t.wage)}/нед).`);
+  return null;
+}
+function fireScout(S,i){ const sc=S.scouts.splice(i,1)[0]; if(sc)news(S,`Скаут ${sc.name} уволен.`); }
+function scoutsTick(S){
+  for(const sc of S.scouts){
+    if(S.tick<sc.nextFind) continue;
+    sc.nextFind=S.tick+rand(14,24);
+    const pot=rand(sc.pot[0],sc.pot[1])+Math.floor(sc.skill/20);
+    const age=rand(15,19);
+    const p=createPlayer(S,{ovr:youthStartOvr(pot,age),pot:Math.min(99,pot),age,loc:'market',youth:true,scouted:true,years:3});
+    const err=Math.max(1,Math.round(8-sc.skill/15));
+    p.meta.potSeen=clamp(p.pot+rand(-err,err),p.ovr,99);
+    p.meta.expire=S.tick+45;
+    S.market.pool.unshift(p);
+    const fee=youthCompFee(p);
+    news(S,`🔎 Скаут ${sc.name}: найден талант ${p.name}, ${p.age} лет, OVR ${p.ovr}, потенциал ~${p.meta.potSeen} (оценка).${p.age<=18?` Компенсация за переход: ~${fmtM(fee)} — можно подписать в любой момент.`:''}`);
+  }
+  S.market.pool=S.market.pool.filter(p=>!p.meta.expire||p.meta.expire>S.tick);
+}
+// Молодёжный трансфер (≤18 лет): компенсация за подготовку, как в реальном футболе.
+// Юниоры не подпадают под трансферные окна — их регистрируют в академию круглый год.
+function youthCompFee(p){
+  // База — доля реальной стоимости (юниоры без профи-контракта стоят дёшево),
+  // плюс надбавка за «вау-потенциал»: гении дороже, но не как готовые звёзды
+  let fee=p.value*0.32+(Math.max(0,(p.meta.potSeen||p.pot)-72))*18000;
+  fee*=p.age<=15?0.65:p.age<=16?0.8:1.0;
+  return Math.max(40000,Math.round(fee));
+}
+function signYouth(S,id){
+  const p=S.market.pool.find(x=>x.id===id);
+  if(!p) return 'Игрок уже недоступен';
+  if(p.age>18) return 'Это уже взрослый игрок — только через трансферное окно';
+  if(!p.meta.scouted) return 'Подписывать юниоров напрямую можно только через своих скаутов';
+  if(S.academy.youth.length>=12) return 'Академия переполнена (макс. 12 воспитанников)';
+  const fee=youthCompFee(p);
+  if(S.money<fee) return 'Недостаточно средств: нужно '+fmtM(fee);
+  fin(S,-fee,'transfer_out',`Компенсация за юниора: ${p.name}`);
+  S.market.pool.splice(S.market.pool.indexOf(p),1);
+  p.loc='academy'; delete p.meta.expire;
+  p.contract={wage:Math.round(wageOf(p.ovr)*0.25),years:3};
+  S.academy.youth.push(p);
+  news(S,`🎓 Юниор ${p.name} (${p.age} лет, OVR ${p.ovr}, потенциал ~${p.meta.potSeen}) подписан в академию за ${fmtM(fee)}. Юниоры не подпадают под трансферные окна.`);
+  return null;
+}
+
+// ---------- 14. АКАДЕМИЯ ----------
+function academyIntake(S){
+  const lvl=S.academy.level;
+  if(lvl<1) return;
+  const n=clamp(1+Math.floor(lvl/2),1,3);
+  for(let i=0;i<n;i++){
+    const pot=rand(52+lvl*4,66+lvl*5), age=rand(15,16);
+    const p=createPlayer(S,{ovr:youthStartOvr(pot,age),pot,age,loc:'academy',youth:true,wage:300,years:3});
+    S.academy.youth.push(p);
+  }
+  news(S,`🎓 Академия: набор ${n} юниоров (уровень ${lvl}).`);
+}
+function promoteYouth(S,id){
+  const p=S.academy.youth.find(x=>x.id===id);
+  if(!p) return 'Не найден';
+  if(p.age<17) return 'Минимальный возраст профи-контракта — 17 лет';
+  if(S.squad.length>=30) return 'Состав полон';
+  S.academy.youth.splice(S.academy.youth.indexOf(p),1);
+  p.loc='squad'; p.contract={wage:Math.round(wageOf(p.ovr)*0.5),years:3};
+  S.squad.push(p);
+  news(S,`⬆️ ${p.name} (${p.age} лет, OVR ${p.ovr}) переведён в основу.`);
+  return null;
+}
+const ACADEMY_UP=[null,8e6,18e6,35e6,60e6]; // стоимость перехода на уровень 2..5
+function upgradeAcademy(S){
+  const lvl=S.academy.level;
+  if(lvl>=5) return 'Максимальный уровень';
+  if(S.academy.project) return 'Строительство уже идёт';
+  const cost=ACADEMY_UP[lvl];
+  if(S.money<cost) return 'Нужно '+fmtM(cost);
+  fin(S,-cost,'construction',`Академия: уровень ${lvl+1}`);
+  S.academy.project={done:S.tick+180};
+  schedule(S,S.tick+180,'academy:done',{});
+  news(S,`🏗️ Началось строительство академии уровня ${lvl+1} (≈6 месяцев, ${fmtM(cost)}).`);
+  return null;
+}
+
+// ---------- 15. СТАДИОН: реалистичные ограничения ----------
+const STADIUM_HARD_CAP=105000; // больше — не разрешат регуляторы
+function startExpansion(S,seats){
+  const st=S.stadium;
+  if(st.project) return 'Уже идёт строительство';
+  seats=Math.round(seats/500)*500;
+  if(seats<1000) return 'Минимальное расширение — 1 000 мест';
+  const maxByShare=Math.round(st.capacity*0.25/500)*500; // максимум +25% за проект
+  if(seats>Math.min(8000,maxByShare)) return `За один проект: не более +${Math.min(8000,maxByShare).toLocaleString('ru')} мест (25% текущей вместимости, максимум 8 000)`;
+  if(st.capacity+seats>STADIUM_HARD_CAP) return `Регуляторный потолок — ${STADIUM_HARD_CAP.toLocaleString('ru')} мест`;
+  const avgAtt=S.stats.attN?S.stats.attSum/S.stats.attN:S.attDemand;
+  if(avgAtt<st.capacity*0.80) return 'Совет директоров блокирует: средняя посещаемость ниже 80% вместимости — расширение экономически не обосновано';
+  const perSeat=st.capacity+seats>60000?5800:4500; // верхние ярусы дороже
+  const cost=seats*perSeat;
+  if(S.money<cost) return `Нужно ${fmtM(cost)} (${fmtM(perSeat)}/место)`;
+  const days=Math.max(90,Math.round(seats/1000)*30); // ~1 мес на 1000 мест, мин. 3 мес
+  fin(S,-cost,'construction',`Расширение стадиона на ${seats.toLocaleString('ru')} мест`);
+  st.project={seats,done:S.tick+days};
+  schedule(S,S.tick+days,'stadium:done',{});
+  news(S,`🏗️ Стройка: +${seats.toLocaleString('ru')} мест за ${fmtM(cost)}, готовность через ${Math.round(days/30)} мес.`);
+  return null;
+}
+const FACILITIES={
+  food:{label:'Фуд-корты',costs:[1.5e6,3.5e6,8e6],desc:'+€2.2/зритель за уровень'},
+  megastore:{label:'Клубный магазин',costs:[2e6,5e6,12e6],desc:'+€2.8/зритель за уровень'},
+  parking:{label:'Парковка',costs:[1e6,2.5e6,6e6],desc:'+€0.8/зритель за уровень'},
+  museum:{label:'Музей клуба',costs:[3e6,7e6,15e6],desc:'+€0.5/зритель, +бренд'},
+  hotel:{label:'Отель при стадионе',costs:[12e6,30e6,70e6],desc:'+€60K/нед за уровень'},
+};
+function upgradeFacility(S,key){
+  const f=S.stadium.fac, def=FACILITIES[key];
+  if(f[key]>=3) return 'Максимальный уровень';
+  const cost=def.costs[f[key]];
+  if(S.money<cost) return 'Нужно '+fmtM(cost);
+  fin(S,-cost,'construction',def.label+' ур.'+(f[key]+1));
+  f[key]++;
+  if(key==='museum')S.brand=clamp(S.brand+1,0,100);
+  news(S,`🏬 ${def.label}: уровень ${f[key]}.`);
+  return null;
+}
+
+// ---------- 16. СПОНСОРЫ ----------
+function sponsorValue(S,mult){
+  const divMult=[12,3,1.2,0.8][S.league.div];
+  const fansMult=1+Math.min(2,S.attDemand/40000);
+  return Math.round((0.3+S.brand/100*1.4)*divMult*fansMult*mult*1e6);
+}
+// Бонусные пункты контрактов: спонсор доплачивает за результат
+const SPONSOR_BONUSES=[
+  {key:'survive', label:'за сохранение прописки в лиге'},
+  {key:'top6',    label:'за топ-6 чемпионата'},
+  {key:'title',   label:'за чемпионство'},
+  {key:'cupwin',  label:'за победу в Кубке страны'},
+  {key:'euroq',   label:'за выход в еврокубки'},
+];
+function refreshSponsorOffers(S){
+  const brands=['Aurora Air','Velotek','Kronos Bank','HelioPay','Nordwind','Titan Energy','Apex Motors','Lumen Telecom','Vertex Crypto','Polaris Tyres'];
+  for(const slot of S.sponsors.slots){
+    slot.offers=[];
+    if(slot.deal) continue;
+    for(let i=0;i<2;i++){
+      const base=sponsorValue(S,slot.mult);
+      // Вариант А: фиксированный. Вариант Б: ниже фикс, но с бонусом за результат
+      if(i===0||chance(40)){
+        slot.offers.push({name:pick(brands),perYear:Math.round(base*(0.85+rng()*0.4)),years:rand(2,4),bonus:null});
+      } else {
+        const b=pick(SPONSOR_BONUSES);
+        const bonusAmt=Math.round(base*(b.key==='title'||b.key==='cupwin'?0.8:b.key==='euroq'?0.6:0.35));
+        slot.offers.push({name:pick(brands),perYear:Math.round(base*(0.65+rng()*0.25)),years:rand(2,4),
+          bonus:{key:b.key,label:b.label,amount:bonusAmt}});
+      }
+    }
+  }
+}
+function paySponsorBonuses(S,results){
+  // results: {survived, top6, title, cupwin, euroq}
+  for(const slot of S.sponsors.slots){
+    const d=slot.deal;
+    if(!d||!d.bonus) continue;
+    if(results[d.bonus.key]){
+      fin(S,d.bonus.amount,'sponsor',`Бонус от ${d.name}: ${d.bonus.label}`);
+      news(S,`💎 ${d.name} выплачивает бонус ${fmtM(d.bonus.amount)} — ${d.bonus.label}!`);
+    }
+  }
+}
+function acceptSponsor(S,slotKey,idx){
+  const slot=S.sponsors.slots.find(s=>s.key===slotKey);
+  if(!slot||slot.deal) return 'Слот занят';
+  const o=slot.offers[idx]; if(!o) return 'Нет предложения';
+  slot.deal={...o}; slot.offers=[];
+  news(S,`🤝 ${o.name} — новый ${slot.label.toLowerCase()}: ${fmtM(o.perYear)}/год на ${o.years} г.`);
+  return null;
+}
+
+// ---------- 17. ТРЕНЕР ----------
+function coachCandidates(S){
+  const base=DIV_META[S.league.div].baseOvr;
+  return [0,1,2].map(i=>{
+    const skill=clamp(base+rand(-4,10)+i*4,40,93);
+    return {name:pick(FIRST)+' '+pick(LAST),skill,wage:Math.round(wageOf(skill)*0.9)};
+  });
+}
+function hireCoach(S,c){
+  if(S.staff.coach) news(S,`Тренер ${S.staff.coach.name} отправлен в отставку.`);
+  S.staff.coach=c;
+  news(S,`🧑‍🏫 ${c.name} (навык ${c.skill}) — новый главный тренер, ${fmtM(c.wage)}/нед.`);
+}
+
+// ---------- 18. ЕВРОКУБКИ ----------
+const EURO_META={
+  CL:{name:'Лига чемпионов',icon:'⭐',oppStr:[76,90],participate:18.6e6,win:2.8e6,r16:9.6e6,qf:10.6e6,sf:12.5e6,fin:15.5e6,trophy:4.5e6},
+  EL:{name:'Лига Европы',icon:'🟠',oppStr:[70,82],participate:3.6e6,win:0.63e6,r16:1.2e6,qf:1.8e6,sf:2.8e6,fin:4.6e6,trophy:4e6},
+  ECL:{name:'Лига конференций',icon:'🟢',oppStr:[64,78],participate:2.9e6,win:0.5e6,r16:0.6e6,qf:1e6,sf:2e6,fin:3e6,trophy:2e6},
+};
+function setupEuro(S,comp){
+  const m=EURO_META[comp], y=seasonYear(S.season);
+  const names=EURO_NAMES.slice().sort(()=>rng()-0.5);
+  const group=[makeTeam(S.name,0,true)];
+  for(let i=0;i<3;i++) group.push(makeTeam(names[i],rand(m.oppStr[0],m.oppStr[1])));
+  S.euro={comp,group,stage:'group',md:0,eliminated:false,pending:null,koOpp:null};
+  fin(S,m.participate,'euro',`${m.name}: участие в группе`);
+  // 6 групповых вторников: сен–дек
+  const dates=[[9,15],[9,29],[10,20],[11,3],[11,24],[12,8]];
+  dates.forEach(([mm,dd],i)=>schedule(S,nextWeekday(tickOf(y,mm,dd),2),'euro:group',{md:i}));
+  news(S,`${m.icon} ${m.name}: группа — ${group.slice(1).map(t=>t.name).join(', ')}.`);
+}
+// раунды двойного кругового для группы из 4 (индекс 0 — игрок)
+const G4=[[[0,3],[1,2]],[[2,0],[3,1]],[[0,1],[2,3]],[[3,0],[2,1]],[[0,2],[1,3]],[[1,0],[3,2]]];
+function playEuroGroup(S,md){
+  const E=S.euro; if(!E.comp||E.stage!=='group')return;
+  const m=EURO_META[E.comp];
+  for(const [hi,ai] of G4[md]){
+    const H=E.group[hi],A=E.group[ai];
+    const hs=H.isPlayer?teamStrength(S,"euro"):H.str, as=A.isPlayer?teamStrength(S,"euro"):A.str;
+    const r=simMatch(hs,as);
+    applyResult(H,A,r);
+    if(H.isPlayer||A.isPlayer){
+      const my=H.isPlayer?r.hg:r.ag, op=H.isPlayer?r.ag:r.hg, opp=H.isPlayer?A.name:H.name;
+      if(H.isPlayer) homeGate(S,1.3);
+      recordTeamMatch(S,my);
+      if(my>op){ fin(S,m.win,'euro','Бонус за победу в группе'); }
+      news(S,`${m.icon} ${H.name} ${r.hg}:${r.ag} ${A.name}`);
+    }
+  }
+  E.md=md+1;
+  if(E.md>=6){
+    const t=sortedTable(E.group), pos=t.findIndex(x=>x.isPlayer)+1;
+    if(pos<=2){
+      E.stage='r16';
+      fin(S,m.r16,'euro','Выход в плей-офф');
+      const y=seasonYear(S.season);
+      schedule(S,nextWeekday(tickOf(y+1,2,17),2),'euro:ko',{stage:'r16'});
+      news(S,`${m.icon} ${pos}-е место в группе — клуб в плей-офф! (+${fmtM(m.r16)})`);
+    } else {
+      E.stage='out'; E.eliminated=true;
+      news(S,`${m.icon} ${pos}-е место в группе — еврокампания завершена.`);
+    }
+  }
+}
+function playEuroKO(S,stage){
+  const E=S.euro; if(!E.comp||E.eliminated)return;
+  const m=EURO_META[E.comp], y=seasonYear(S.season);
+  const opp=makeTeam(pick(EURO_NAMES),rand(m.oppStr[0]+2,m.oppStr[1]+3));
+  const home=stage!=='final'&&chance(50);
+  const ms=teamStrength(S,"euro");
+  const r=home?simMatch(ms,opp.str):simMatch(opp.str,ms);
+  let my=home?r.hg:r.ag, op=home?r.ag:r.hg;
+  let pens='';
+  if(my===op){ let p1=rand(2,5),p2=rand(2,5); while(p1===p2){p1=rand(3,6);p2=rand(2,5);} pens=` (пен. ${p1}:${p2})`; my+=p1>p2?1:0; op+=p1>p2?0:1; }
+  if(home&&stage!=='final') homeGate(S,1.5);
+  recordTeamMatch(S,my);
+  const won=my>op;
+  const names={r16:'1/8 финала',qf:'Четвертьфинал',sf:'Полуфинал',final:'ФИНАЛ'};
+  news(S,`${m.icon} ${names[stage]}: ${S.name} ${won?'побеждает':'уступает'} ${opp.name}${pens}.`);
+  if(!won){ E.eliminated=true; E.stage='out'; return; }
+  if(stage==='r16'){ fin(S,m.qf,'euro','Выход в 1/4'); E.stage='qf'; schedule(S,nextWeekday(tickOf(y+1,4,7),2),'euro:ko',{stage:'qf'}); }
+  else if(stage==='qf'){ fin(S,m.sf,'euro','Выход в 1/2'); E.stage='sf'; schedule(S,nextWeekday(tickOf(y+1,4,28),2),'euro:ko',{stage:'sf'}); }
+  else if(stage==='sf'){ fin(S,m.fin,'euro','Выход в финал'); E.stage='final'; schedule(S,nextWeekday(tickOf(y+1,5,27),3),'euro:ko',{stage:'final'}); }
+  else {
+    fin(S,m.trophy,'euro','Победа в турнире!');
+    S.trophies.push({name:m.name,year:seasonYear(S.season)+1});
+    S.brand=clamp(S.brand+8,0,100); S.rep=clamp(S.rep+7,0,100); S.attDemand*=1.1;
+    S.board.conf=clamp(S.board.conf+25,0,100);
+    E.stage='champion';
+    news(S,`🏆🏆 ${S.name} — ПОБЕДИТЕЛЬ ${m.name.toUpperCase()}! Бонус ${fmtM(m.trophy)}.`);
+  }
+}
+
+// ---------- 18b. КУБОК СТРАНЫ (на вылет, сенсации, драма) ----------
+const CUP_STAGES=[
+  {name:'1/16 финала', prize:0.25e6, m:9, d:22, wd:3, ny:false},
+  {name:'1/8 финала',  prize:0.5e6,  m:10,d:27, wd:3, ny:false},
+  {name:'Четвертьфинал',prize:1.1e6, m:2, d:2,  wd:3, ny:true},
+  {name:'Полуфинал',   prize:2.2e6,  m:4, d:14, wd:3, ny:true},
+  {name:'ФИНАЛ КУБКА', prize:3.6e6,  m:5, d:22, wd:6, ny:true},
+];
+function playCupRound(S,idx){
+  if(!S.cup||!S.cup.alive||S.gameOver) return;
+  const st=CUP_STAGES[idx];
+  const d=clamp(pick([S.league.div,S.league.div,rand(0,3),rand(0,3)]),0,3);
+  const oppName=pick(TEAM_NAMES[d]);
+  const oppStr=clamp(rand(DIV_META[d].str[0],DIV_META[d].str[1])+(idx>=3?rand(2,6):0),30,94);
+  const home=idx===4?false:chance(50); // финал — нейтральное поле
+  const ms=teamStrength(S,"cup");
+  const r=home?simMatch(ms,oppStr):simMatch(oppStr,ms);
+  let my=home?r.hg:r.ag, op=home?r.ag:r.hg, pens='';
+  if(my===op){ let p1=rand(2,5),p2=rand(2,5); while(p1===p2){p1=rand(3,6);p2=rand(2,5);} pens=` (пен. ${p1}:${p2})`; my+=p1>p2?1:0; op+=p1>p2?0:1; }
+  if(home) homeGate(S,1.1);
+  if(idx===4) fin(S,Math.round(S.attDemand*0.4*DIV_META[S.league.div].eqPrice),'ticket','Доля билетов финала кубка');
+  recordTeamMatch(S,my);
+  const won=my>op;
+  S.cup.history.push({stage:st.name,opp:oppName,my,op,pens,won,home});
+  news(S,`${won?'✅':'❌'} Кубок страны, ${st.name}: ${S.name} ${my}:${op}${pens} ${oppName}${home?' (дома)':idx===4?' (нейтральное поле)':' (в гостях)'}`);
+  if(won){
+    fin(S,st.prize,'prize','Кубок страны: '+st.name);
+    if(oppStr-ms>=8){ S.board.conf=clamp(S.board.conf+4,0,100); S.brand=clamp(S.brand+2,0,100); news(S,`🎇 СЕНСАЦИЯ! ${S.name} выбивает фаворита ${oppName}! Пресса в восторге.`); }
+    if(idx===4){
+      S.trophies.push({name:'Кубок страны',year:seasonYear(S.season)+1});
+      S.board.conf=clamp(S.board.conf+15,0,100);
+      S.brand=clamp(S.brand+5,0,100); S.rep=clamp(S.rep+4,0,100); S.attDemand*=1.05;
+      news(S,`🏆 ${S.name} — ОБЛАДАТЕЛЬ КУБКА СТРАНЫ! Город гуляет всю ночь.`);
+    } else S.cup.stageIdx=idx+1;
+  } else {
+    S.cup.alive=false;
+    if(ms-oppStr>=10){ S.board.conf=clamp(S.board.conf-5,0,100); news(S,`🗞️ Позор: вылет из кубка от ${DIV_META[d].name}! Совет директоров требует объяснений.`); }
+  }
+}
+
+// ---------- 18c. АРЕНДЫ ----------
+function loanOut(S,id){
+  const p=S.squad.find(x=>x.id===id);
+  if(!p) return 'Игрок не найден';
+  if(!isWindow(dateOf(S.tick))) return 'Аренды оформляются только в трансферное окно';
+  if(p.meta.loanedIn) return 'Этот игрок сам арендован — нельзя суб-арендовать';
+  if(S.squad.length<=15) return 'Состав слишком короткий для аренды (нужно >15)';
+  S.squad.splice(S.squad.indexOf(p),1);
+  const club=pick(TEAM_NAMES[clamp(S.league.div+1,0,3)]);
+  S.loans.push({p,club});
+  news(S,`📋 ${p.name} отдан в аренду в «${club}» до 1 июля. Арендатор платит 70% зарплаты.${p.age<=23?' Молодой игрок получит игровую практику — ускоренный рост.':''}`);
+  return null;
+}
+function rentIn(S,id){
+  const p=S.market.pool.find(x=>x.id===id);
+  if(!p) return 'Игрок недоступен';
+  const d=dateOf(S.tick);
+  if(!isWindow(d)) return 'Окно закрыто';
+  if(S.flags.banThisSummer&&(d.m===7||d.m===8)) return 'ФФП-запрет на регистрации';
+  if(p.age>23) return 'В аренду отдают только молодых (до 23 лет)';
+  if(S.squad.length>=30) return 'Состав полон';
+  const fee=Math.max(100000,Math.round(p.value*0.08));
+  if(S.money<fee) return 'Нужно '+fmtM(fee)+' (арендная плата)';
+  fin(S,-fee,'transfer_out',`Аренда: ${p.name}`);
+  S.market.pool.splice(S.market.pool.indexOf(p),1);
+  p.loc='squad'; p.meta.loanedIn=true;
+  p.contract={wage:wageOf(p.ovr),years:1};
+  S.squad.push(p);
+  news(S,`📋 ${p.name} (OVR ${p.ovr}) арендован до конца сезона за ${fmtM(fee)}.`);
+  return null;
+}
+
+// ---------- 18d. ПЕРЕГОВОРЫ С КОНКРЕТНЫМИ СУММАМИ ----------
+const OFFER_LEVELS=[
+  {label:'Скромное', mult:0.85, chance:35},
+  {label:'Справедливое', mult:1.00, chance:75},
+  {label:'Щедрое', mult:1.15, chance:95},
+];
+function askPrice(p){ return Math.round(p.value*(p.meta.scouted?0.85:1.0)*1.05); }
+function makeOffer(S,id,level){
+  const p=S.market.pool.find(x=>x.id===id);
+  if(!p) return 'Игрок уже недоступен';
+  const d=dateOf(S.tick);
+  if(!isWindow(d)) return 'Трансферное окно закрыто (июль–август и январь)';
+  if(S.flags.banThisSummer&&(d.m===7||d.m===8)) return 'ФФП-запрет: этим летом покупки запрещены';
+  if(S.squad.length>=30) return 'Состав полон (макс. 30)';
+  if(p.meta.refusedUntil&&p.meta.refusedUntil>S.tick) return `Агент ${p.name} не ведёт переговоры ещё ${p.meta.refusedUntil-S.tick} дн. после отказа`;
+  const L=OFFER_LEVELS[level]||OFFER_LEVELS[1];
+  const offer=Math.round(askPrice(p)*L.mult);
+  if(S.money<offer) return 'Недостаточно средств: нужно '+fmtM(offer);
+  if(chance(L.chance+(p.meta.scouted?5:0))){
+    fin(S,-offer,'transfer_out',`Трансфер: ${p.name}`);
+    S.market.pool.splice(S.market.pool.indexOf(p),1);
+    p.loc='squad';
+    p.contract={wage:Math.round(wageOf(p.ovr)*1.12),years:rand(3,5)};
+    S.squad.push(p);
+    news(S,`✍️ Сделка! ${p.name} (OVR ${p.ovr}) куплен за ${fmtM(offer)} (${L.label.toLowerCase()} предложение).`);
+  } else {
+    p.meta.refusedUntil=S.tick+14;
+    const hint=Math.round(Math.max(askPrice(p)*1.1,offer*1.12));
+    news(S,`🚫 ${fmtM(offer)} за ${p.name} — отказ. Агент намекает: ближе к ${fmtM(hint)}. Возврат к переговорам через 14 дн.`);
+  }
+  return null;
+}
+function buyPlayer(S,id){ return makeOffer(S,id,1); } // совместимость
+function aiBidsTick(S){
+  S.negs=S.negs.filter(b=>b.expire>S.tick&&S.squad.some(p=>p.id===b.pid));
+  const d=dateOf(S.tick);
+  if(!isWindow(d)||S.gameOver) return;
+  // --- Живой рынок: ИИ-клубы торгуют между собой (видно в новостях, меняет силу команд) ---
+  if(chance(9)){
+    const dFrom=rand(0,3), divFrom=S.league.divs[dFrom];
+    const seller=divFrom[rand(0,19)];
+    if(!seller.isPlayer){
+      const dTo=clamp(dFrom-(chance(60)?1:0),0,3);
+      const buyer=S.league.divs[dTo][rand(0,19)];
+      if(!buyer.isPlayer&&buyer!==seller){
+        const fee=Math.round(lerpTable(VALUE_TBL,DIV_META[dFrom].baseOvr+rand(0,8))*1e6*(0.5+rng()));
+        const pname=pick(FIRST)+' '+pick(LAST);
+        buyer.str=clamp(buyer.str+1,30,94);
+        seller.str=clamp(seller.str-1,30,94);
+        if(dFrom<=Math.min(S.league.div+1,3)) // показываем только релевантные игроку сделки
+          news(S,`🔁 Рынок: «${buyer.name}» покупает ${pname} у «${seller.name}» за ~${fmtM(fee)}.`);
+      }
+    }
+  }
+  // --- Входящие офферы на НАШИХ: охота идёт за молодыми с потенциалом и звёздами дивизиона ---
+  if(S.negs.length>=3||!chance([5,6,8,9][S.league.div])) return;
+  const minVal=[1.5e6,600000,250000,120000][S.league.div];
+  const cands=S.squad.filter(p=>p.value>=minVal&&!p.meta.loanedIn);
+  if(!cands.length) return;
+  const weighted=[];
+  for(const p of cands){
+    let w=1;
+    if(p.age<=23&&p.pot-p.ovr>=5) w+=3;               // высокий потенциал — скауты слетаются
+    if(p.ovr>=DIV_META[S.league.div].baseOvr+6) w+=2; // звезда дивизиона
+    for(let k=0;k<w;k++) weighted.push(p);
+  }
+  const p=weighted[rand(0,weighted.length-1)];
+  if(S.negs.some(b=>b.pid===p.id)) return;
+  const hot=p.age<=23&&p.pot-p.ovr>=5;
+  const fee=Math.round(p.value*(0.8+rng()*0.5)*(hot?1.15:1));
+  const club=pick(EURO_NAMES.concat(TEAM_NAMES[0]));
+  S.negs.push({bid:S.nextId++,pid:p.id,club,fee,expire:S.tick+7,countered:false});
+  news(S,`📨 «${club}» предлагает ${fmtM(fee)} за ${hot?'таланта ':''}${p.name} (наша оценка ${fmtM(p.value)}). Действует 7 дней.`);
+}
+function respondBid(S,bidId,action){
+  const b=S.negs.find(x=>x.bid===bidId);
+  if(!b) return 'Предложение истекло';
+  const p=S.squad.find(x=>x.id===b.pid);
+  if(!p){ S.negs.splice(S.negs.indexOf(b),1); return 'Игрок недоступен'; }
+  if(action==='reject'){
+    S.negs.splice(S.negs.indexOf(b),1);
+    news(S,`✋ Предложение «${b.club}» по ${p.name} отклонено.`);
+    return null;
+  }
+  if(action==='accept'){
+    if(S.squad.length<=14) return 'Нельзя: останется меньше 14 игроков';
+    S.negs.splice(S.negs.indexOf(b),1);
+    S.squad.splice(S.squad.indexOf(p),1);
+    fin(S,b.fee,'transfer_in',`Продажа: ${p.name} → ${b.club}`);
+    if(b.fee>p.value*1.1){ S.board.conf=clamp(S.board.conf+3,0,100); news(S,`💰 ${p.name} продан в «${b.club}» за ${fmtM(b.fee)} — совет аплодирует выгодной сделке!`); }
+    else news(S,`💰 ${p.name} продан в «${b.club}» за ${fmtM(b.fee)}.`);
+    return null;
+  }
+  if(action==='counter'){
+    if(b.countered) return 'Вы уже поднимали цену — вторая попытка сорвёт сделку';
+    b.countered=true;
+    const newFee=Math.round(b.fee*1.22);
+    const ch=b.fee<p.value?60:38;
+    if(chance(ch)){ b.fee=newFee; b.expire=S.tick+5; news(S,`🤝 «${b.club}» соглашается поднять цену до ${fmtM(newFee)}!`); }
+    else { S.negs.splice(S.negs.indexOf(b),1); news(S,`❌ «${b.club}» выходит из переговоров по ${p.name} — пожадничали.`); }
+    return null;
+  }
+  return 'Неизвестное действие';
+}
+
+// ---------- 18e. СОВЕТ ДИРЕКТОРОВ: доверие и увольнение ----------
+function fired(S,reason){
+  if(S.gameOver) return;
+  S.gameOver=reason;
+  news(S,`🚪 ${reason}`);
+}
+function boardReview(S,d){
+  if(S.gameOver) return;
+  if(d.m===7||d.m===8) return; // летом не оценивают
+  const pos=myPos(S), t=S.board.target;
+  let delta=clamp((t-pos)*1.2,-6,6);
+  if(S.money<0) delta-=2;
+  if(S.money<-50e6){ fired(S,`Клуб на грани банкротства (${fmtM(S.money)}). Совет директоров отстранил вас от должности.`); return; }
+  S.board.conf=clamp(S.board.conf+delta,0,100);
+  if(S.board.conf<=30&&!S.board.warned30){ S.board.warned30=true; news(S,`⚠️ Совет директоров недоволен: ${pos}-е место при ожидании топ-${t}. Доверие падает.`); }
+  if(S.board.conf<=15&&!S.board.warned15){ S.board.warned15=true; news(S,`🔥 УЛЬТИМАТУМ: исправьте результаты в ближайшие месяцы — или ищите новую работу.`); }
+  if(S.board.conf<=0) fired(S,`Совет директоров уволил вас: ${pos}-е место при ожидании топ-${t}. Контракт расторгнут.`);
+}
+
+function loanLimit(S){
+  // Банк смотрит на доходы клуба: лимит = ~1.2 годовых дохода (ТВ+спонсоры), потолок €150M
+  const annual=DIV_META[S.league.div].tv+S.sponsors.slots.reduce((s,sl)=>s+(sl.deal?sl.deal.perYear:0),0);
+  return Math.min(150e6,Math.max(2e6,Math.round(annual*1.2)));
+}
+function takeLoan(S,amt){
+  const lim=loanLimit(S);
+  if(S.loan.principal+amt>lim) return `Банк отказывает: кредитный лимит клуба — ${fmtM(lim)} (зависит от ТВ-контракта и спонсоров)`;
+  if(S.board.conf<25) return 'Совет директоров блокирует займ: доверие к вам слишком низкое для долговой нагрузки';
+  S.loan.principal+=amt;
+  fin(S,amt,'other_in','Банковский кредит (7% годовых)');
+  // Долги нервируют совет
+  if(S.loan.principal>lim*0.6){ S.board.conf=clamp(S.board.conf-5,0,100); news(S,`🏦 Кредит ${fmtM(amt)} получен. Совет обеспокоен долгом ${fmtM(S.loan.principal)} — доверие −5.`); }
+  else news(S,`🏦 Кредит ${fmtM(amt)} под 7% годовых. Долг: ${fmtM(S.loan.principal)}.`);
+  return null;
+}
+function repayLoan(S,amt){
+  amt=Math.min(amt,S.loan.principal,S.money);
+  if(amt<=0) return 'Нечего погашать';
+  S.loan.principal-=amt;
+  fin(S,-amt,'other_out','Погашение кредита');
+  return null;
+}
+
+// ---------- 20. ХОД ВРЕМЕНИ ----------
+const HANDLERS={
+  'cup:round':(S,ev)=>{ if(S.cup&&S.cup.alive&&S.cup.stageIdx===ev.data.idx) playCupRound(S,ev.data.idx); },
+  'league:round':(S,ev)=>playLeagueRound(S,ev.data.r),
+  'season:end':S=>seasonEnd(S),
+  'season:start':S=>seasonStart(S,false),
+  'euro:group':(S,ev)=>playEuroGroup(S,ev.data.md),
+  'euro:ko':(S,ev)=>playEuroKO(S,ev.data.stage),
+  'stadium:done':S=>{
+    const p=S.stadium.project; if(!p)return;
+    S.stadium.capacity+=p.seats; S.stadium.project=null;
+    news(S,`🏟️ Новая трибуна открыта! Вместимость: ${S.stadium.capacity.toLocaleString('ru')}.`);
+  },
+  'academy:done':S=>{
+    if(!S.academy.project)return;
+    S.academy.level++; S.academy.project=null;
+    news(S,`🎓 Академия достигла уровня ${S.academy.level}!`);
+  },
+};
+function monthlyTick(S,d){
+  // ТВ-деньги: 10 равных траншей с августа по май — как реальные выплаты лиги
+  if(d.m>=8||d.m<=5) fin(S,Math.round(DIV_META[S.league.div].tv/10),'tv','ТВ-транш '+DIV_META[S.league.div].name);
+  // Выплаты солидарности нижним лигам (как в Англии: ПЛ финансирует пирамиду)
+  if(S.league.div>=2&&(d.m>=8||d.m<=5)) fin(S,[0,0,55000,40000][S.league.div],'tv','Выплата солидарности от Премьер-лиги');
+  for(const slot of S.sponsors.slots) if(slot.deal)
+    fin(S,Math.round(slot.deal.perYear/12),'sponsor',`${slot.deal.name} (${slot.label})`);
+  // Развитие игроков основы: молодёжь растёт от игровой практики,
+  // скорость зависит от уровня академии (база) и класса тренера
+  const devBoost=S.academy.level*2+(S.staff.coach?Math.floor(S.staff.coach.skill/25):0);
+  for(const p of S.squad){
+    if(p.ovr<p.pot){
+      let ch=p.age<=21?35:p.age<=24?16:p.age<=28?5:0;
+      if(p.age<=24) ch+=devBoost; // инфраструктура ускоряет рост молодых
+      if(p.traits&&p.traits.includes('wonder')) ch=Math.round(ch*1.6); // вундеркинды растут быстрее
+      if(chance(ch)){
+        p.ovr++; p.value=playerValue(p);
+        if(p.age<=23&&p.pot-p.ovr<=2) news(S,`📈 ${p.name} (${p.age}) прогрессирует: OVR ${p.ovr}. Скауты соперников заметили.`);
+      }
+    }
+  }
+  for(const p of S.academy.youth){
+    let ch=22+S.academy.level*6;
+    if(p.traits&&p.traits.includes('wonder')) ch=Math.round(ch*1.6);
+    if(p.ovr<p.pot&&chance(ch)){ p.ovr++; p.value=playerValue(p); }
+  }
+  // Бренд медленно тянется к результатам
+  S.fin.month={inc:0,exp:0};
+}
+function weeklyTick(S){
+  fin(S,-weeklyWageBill(S),'wages','Зарплатная ведомость');
+  // Операционные расходы клуба (логистика, администрация, матчдэй-операции) — зависят от уровня
+  fin(S,-[700000,140000,30000,11000][S.league.div],'other_out','Операционные расходы клуба');
+  fin(S,-Math.round(S.stadium.capacity*[1.6,1.3,1.0,0.8][S.league.div]),'stadium_op','Эксплуатация стадиона');
+  // Академия: масштаб расходов зависит от дивизиона (в Лиге 2 — скромные тренировочные базы)
+  if(S.academy.level>0) fin(S,-S.academy.level*[25000,12000,6000,3000][S.league.div],'academy_op','Содержание академии');
+  if(S.loan.principal>0) fin(S,-Math.round(S.loan.principal*0.07/52),'interest','Проценты по кредиту');
+}
+function nextDay(S){
+  if(S.gameOver) return;
+  S.tick++;
+  const d=dateOf(S.tick);
+  if(S.tick%7===0) weeklyTick(S);
+  if(d.d===1){ monthlyTick(S,d); boardReview(S,d); }
+  if(isWindow(d)&&S.tick-S.market.lastRefresh>=7) refreshMarket(S);
+  scoutsTick(S);
+  aiBidsTick(S);
+  processSchedule(S);
+}
+
+// ---------- 21. НОВАЯ ИГРА ----------
+const PRESETS=[
+  {id:0,badge:'🌱',nm:'Олдфилд Таун',div:3,money:3e6,brand:12,rep:15,att:4200,cap:7500,ovr:50,price:14,
+   desc:'Клуб из Лиги 2. Бюджет €3M, стадион на 7 500. Стратегия: растить таланты академии и продавать наверх, копить на повышение.'},
+  {id:1,badge:'⚡',nm:'Истпорт Сити',div:1,money:12e6,brand:32,rep:30,att:14000,cap:24000,ovr:64,price:27,
+   desc:'Крепкий клуб Чемпионшипа. €12M на счету, стадион 24 000. Цель — Премьер-лига.'},
+  {id:2,badge:'🛡️',nm:'Норбридж Юнайтед',div:0,money:55e6,brand:55,rep:50,att:31000,cap:39000,ovr:75,price:46,
+   desc:'Середняк Премьер-лиги. ТВ-деньги текут рекой, но и зарплаты — топовые.'},
+  {id:3,badge:'👑',nm:'Краун Атлетик',div:0,money:130e6,brand:82,rep:75,att:58000,cap:64000,ovr:82,price:58,
+   desc:'Гранд с историей. Ожидания: титулы и Лига чемпионов. Любая осечка — скандал.'},
+];
+function newGame(presetId,seed){
+  setSeed(seed||((Date.now()%2147483647)>>>0));
+  const c=PRESETS[presetId];
+  const S={
+    version:2, seed:seed||0, tick:0, schedule:[],
+    name:c.nm, badge:c.badge,
+    money:c.money, brand:c.brand, rep:c.rep, attDemand:c.att,
+    squad:[], nextId:1,
+    league:{div:c.div,divs:[],rounds:[],myIdx:0},
+    euro:{comp:null,pending:null,eliminated:false,stage:null,group:null,md:0},
+    market:{pool:[],lastRefresh:-99},
+    scouts:[], academy:{level:c.div<=1?1:1,youth:[],project:null},
+    stadium:{capacity:c.cap,ticketPrice:c.price,project:null,fac:{food:c.div===0?1:0,megastore:c.div===0?1:0,parking:1,museum:0,hotel:0}},
+    sponsors:{slots:[
+      {key:'shirt',label:'Титульный спонсор',mult:1.0,deal:null,offers:[]},
+      {key:'kit',label:'Технический спонсор',mult:0.65,deal:null,offers:[]},
+      {key:'naming',label:'Права на название арены',mult:0.4,deal:null,offers:[]},
+    ]},
+    staff:{coach:null},
+    cup:null, loans:[], negs:[], history:[],
+    board:{conf:60,target:10,warned30:false,warned15:false},
+    gameOver:null,
+    loan:{principal:0},
+    fin:{ledger:[],month:{inc:0,exp:0},season:{inc:0,exp:0},byCat:{},ffp:[]},
+    stats:{attSum:0,attN:0},
+    flags:{banThisSummer:false,banNextSummer:false},
+    trophies:[], news:[], season:1, lastMatch:null,
+  };
+  // Лиги: 4 дивизиона по 20 команд
+  for(let d=0;d<4;d++){
+    const [lo,hi]=DIV_META[d].str;
+    S.league.divs.push(TEAM_NAMES[d].map((n,i)=>{
+      if(d===c.div&&i===0) return makeTeam(c.nm,0,true);
+      return makeTeam(n,rand(lo,hi));
+    }));
+  }
+  // Стартовый состав ~21 игрок
+  const mix=[['GK',2],['DF',7],['MF',7],['FW',5]];
+  for(const [pos,n] of mix) for(let i=0;i<n;i++){
+    S.squad.push(createPlayer(S,{pos,ovr:c.ovr+rand(-5,5),age:rand(19,32),years:rand(1,4)}));
+  }
+  // Тренер по умолчанию
+  S.staff.coach={name:pick(FIRST)+' '+pick(LAST),skill:c.ovr+rand(-3,4),wage:Math.round(wageOf(c.ovr)*0.7)};
+  // Стартовый спонсор на главный слот
+  S.sponsors.slots[0].deal={name:'Local Brewery Co',perYear:sponsorValue(S,0.7),years:2};
+  seasonStart(S,true);
+  refreshMarket(S); // рынок доступен сразу — окно ведь открыто 1 июля
+  news(S,`🎉 Добро пожаловать в ${c.nm}! Вы — председатель правления.`);
+  return S;
+}
+
+// ---------- 22. СОХРАНЕНИЯ (слоты, версии, миграции, файлы) ----------
+const SAVE_VERSION=2;
+// Резервное хранилище в памяти — если localStorage недоступен (приватный режим, песочница)
+const _memStore={};
+function storeSet(key,val){
+  try{ localStorage.setItem(key,val); return 'local'; }
+  catch(e){ _memStore[key]=val; return 'memory'; }
+}
+function storeGet(key){
+  try{ const v=localStorage.getItem(key); if(v!==null) return v; }catch(e){}
+  return _memStore[key]!==undefined?_memStore[key]:null;
+}
+function storeDel(key){
+  try{ localStorage.removeItem(key); }catch(e){}
+  delete _memStore[key];
+}
+// Миграции старых сейвов: каждая функция поднимает версию на 1
+const MIGRATIONS={
+  // 1→2 (пример на будущее); сейчас актуальная версия 2
+};
+function migrate(S){
+  let guard=0;
+  while(S.version<SAVE_VERSION&&guard++<20){
+    const m=MIGRATIONS[S.version];
+    if(!m) return null;
+    m(S); S.version++;
+  }
+  // Дозаполнение полей, добавленных после ранних сейвов v2 (мягкая миграция)
+  if(!S.history) S.history=[];
+  if(!S.negs) S.negs=[];
+  if(!S.loans) S.loans=[];
+  if(!S.board) S.board={conf:60,target:10,warned30:false,warned15:false};
+  if(S.gameOver===undefined) S.gameOver=null;
+  if(!S.cup) S.cup=null;
+  // v3-поля: таланты и сезонная статистика
+  const fixP=p=>{ if(!p)return; if(!p.traits)p.traits=rollTraits(p); if(!p.sstats)p.sstats=blankSStats(); p.value=playerValue(p); };
+  (S.squad||[]).forEach(fixP);
+  (S.market&&S.market.pool||[]).forEach(fixP);
+  (S.academy&&S.academy.youth||[]).forEach(fixP);
+  (S.loans||[]).forEach(l=>fixP(l.p));
+  return S;
+}
+function serialize(S){
+  return JSON.stringify({fmt:'chairman-save',v:SAVE_VERSION,at:Date.now(),data:S});
+}
+function deserialize(json){
+  let raw;
+  try{ raw=typeof json==='string'?JSON.parse(json):json; }catch(e){ return null; }
+  // Поддержка двух форматов: обёртка {fmt,data} и «голый» state (старый экспорт)
+  const S=raw&&raw.fmt==='chairman-save'?raw.data:raw;
+  if(!S||typeof S.version!=='number'||!S.name||typeof S.tick!=='number') return null;
+  return migrate(S);
+}
+function saveMeta(S){
+  const d=dateOf(S.tick);
+  return {name:S.name,badge:S.badge,season:seasonYear(S.season),div:DIV_META[S.league.div].name,
+    money:S.money,date:`${d.d} ${MONTHS_RU[d.m-1]} ${d.y}`,at:Date.now(),trophies:S.trophies.length};
+}
+const SLOT_COUNT=3;
+function saveToSlot(S,slot){ // slot: 0..2, либо 'auto'
+  const key=slot==='auto'?'fc2_auto':'fc2_slot'+slot;
+  const mode=storeSet(key,serialize(S));
+  storeSet(key+'_meta',JSON.stringify(saveMeta(S)));
+  return mode;
+}
+function loadFromSlot(slot){
+  const key=slot==='auto'?'fc2_auto':'fc2_slot'+slot;
+  const raw=storeGet(key);
+  return raw?deserialize(raw):null;
+}
+function slotMeta(slot){
+  const key=(slot==='auto'?'fc2_auto':'fc2_slot'+slot)+'_meta';
+  const raw=storeGet(key);
+  try{ return raw?JSON.parse(raw):null; }catch(e){ return null; }
+}
+function deleteSlot(slot){
+  const key=slot==='auto'?'fc2_auto':'fc2_slot'+slot;
+  storeDel(key); storeDel(key+'_meta');
+}
+// Совместимость со старым ключом
+function legacyLoad(){
+  const raw=storeGet('fc_v2');
+  return raw?deserialize(raw):null;
+}
+function saveGame(S){ // автосейв (вызывается ядром UI после действий)
+  return saveToSlot(S,'auto');
+}
+function loadGame(json){ return deserialize(json); }
+
+/* =====================================================================
+ * UI — только чтение состояния и отправка команд ядру.
+ * ===================================================================== */
+if(typeof window!=='undefined') window.GameCore={newGame,nextDay,dateOf,fmtDate,fmtM,buyPlayer,sellPlayer,renewContract,hireScout,fireScout,promoteYouth,upgradeAcademy,signYouth,youthCompFee,TRAITS,effOvr,startExpansion,upgradeFacility,acceptSponsor,coachCandidates,hireCoach,takeLoan,repayLoan,teamStrength,sortedTable,myPos,healthyXI,weeklyWageBill,isWindow,saveGame,loadGame,PRESETS,DIV_META,FACILITIES,SCOUT_TIERS,EURO_META,STADIUM_HARD_CAP,FIN_CATS,refreshSponsorOffers,makeOffer,askPrice,respondBid,loanOut,rentIn,OFFER_LEVELS,CUP_STAGES,formationGaps,loanLimit,buildCommentary,FORMATION_MIN,SPONSOR_BONUSES,serialize,deserialize,saveToSlot,loadFromSlot,slotMeta,deleteSlot};
+
+if(typeof document!=='undefined'&&document.getElementById('club-list')){
+(function(){
+  let S=null, tab='dash';
+  const $=id=>document.getElementById(id);
+  const TABS=[['dash','📊 Обзор'],['league','🏆 Лига'],['cup','🏅 Кубок'],['euro','🌍 Еврокубки'],['squad','👥 Состав'],['market','💹 Трансферы'],['academy','🎓 Академия'],['stadium','🏟️ Стадион'],['finance','💰 Финансы'],['club','🤝 Клуб'],['history','📜 История']];
+
+  function startGame(presetId){
+    S=newGame(presetId);
+    $('screen-select').style.display='none';
+    $('game-root').style.display='block';
+    render();
+  }
+  function err(msg){ if(msg) showModal(`<div class="warn">${msg}</div><button class="btn" onclick="UI.closeModal()">ОК</button>`); }
+  function showModal(html){ $('modal-body').innerHTML=html; $('modal-bg').classList.add('on'); }
+
+  function confColor(c){ return c>50?'var(--green)':c>25?'var(--gold)':'var(--red)'; }
+  function traitIcons(p){
+    if(!p.traits||!p.traits.length) return '';
+    return p.traits.map(k=>TRAITS[k]?`<span title="${TRAITS[k].nm}: ${TRAITS[k].ds}" style="cursor:help;">${TRAITS[k].ic}</span>`:'').join('');
+  }
+  function findPlayer(id){
+    return S.squad.find(p=>p.id===id)||S.market.pool.find(p=>p.id===id)||S.academy.youth.find(p=>p.id===id)||(S.loans.find(l=>l.p.id===id)||{}).p||null;
+  }
+  function render(){
+    if(!S)return;
+    if(S.gameOver){
+      $('topbar').innerHTML=`<span class="club-title">${S.badge} ${S.name}</span>`;
+      $('nav').innerHTML='';
+      $('f-date').textContent=fmtDate(S.tick);
+      $('f-news').textContent='';
+      $('main').innerHTML=`<div class="card" style="text-align:center; padding:40px; border-color:var(--red);">
+        <div style="font-size:3rem;">🚪</div>
+        <h2 style="color:var(--red); margin:12px 0;">ВЫ УВОЛЕНЫ</h2>
+        <p style="color:var(--dim); max-width:480px; margin:0 auto 16px;">${S.gameOver}</p>
+        <div class="ds" style="margin-bottom:16px;">Карьера: ${S.season} сезон(ов) · ${S.trophies.length} трофеев · ${DIV_META[S.league.div].name}</div>
+        ${S.trophies.length?`<div style="margin-bottom:16px;">${S.trophies.map(t=>`<span class="tag gold">🏆 ${t.name} ${t.year}</span>`).join(' ')}</div>`:''}
+        <button class="btn gold" onclick="UI.newCareer()">Начать новую карьеру</button>
+        <button class="btn" onclick="UI.showSaves()">💾 Загрузить сохранение</button>
+      </div>`;
+      return;
+    }
+    const d=dateOf(S.tick);
+    $('topbar').innerHTML=`
+      <span class="club-title">${S.badge} ${S.name}</span>
+      <span class="stat">💰 <b class="money">${fmtM(S.money)}</b></span>
+      <span class="stat">⭐ Бренд <b>${Math.round(S.brand)}</b></span>
+      <span class="stat">📣 Репутация <b>${Math.round(S.rep)}</b></span>
+      <span class="stat">🏟️ Интерес <b>${Math.round(S.attDemand).toLocaleString('ru')}</b></span>
+      <span class="stat">${DIV_META[S.league.div].name}, <b>${myPos(S)}-е</b></span>
+      <span class="stat">👔 Доверие <b style="color:${confColor(S.board.conf)}">${Math.round(S.board.conf)}</b></span>
+      <span class="stat">${isWindow(d)?'<span class="tag green">Окно открыто</span>':'<span class="tag">Окно закрыто</span>'}</span>`;
+    $('nav').innerHTML=TABS.map(([k,l])=>`<button class="${tab===k?'active':''}" onclick="UI.tab('${k}')">${l}</button>`).join('');
+    $('f-date').textContent=`${fmtDate(S.tick)} · сезон ${seasonYear(S.season)}/${(seasonYear(S.season)+1)%100}`;
+    $('f-news').textContent=S.news[0]?S.news[0].txt:'';
+    $('main').innerHTML=SCREENS[tab]();
+    renderNoti();
+  }
+
+  /* ---- right-side notifications panel ---- */
+  function notiKind(t){
+    if(/травмирован|🚑|⚠️|УВОЛЕН|штраф|ФФП|просрочен/i.test(t)) return ['nt-alert','Важное'];
+    if(/продан|куплен|арендован|аренд[ау]|трансфер|Рынок|переходит|подписан|контракт прод/i.test(t)) return ['nt-transfer','Трансфер'];
+    if(/^✅/.test(t)) return ['nt-win','Победа'];
+    if(/^❌/.test(t)) return ['nt-loss','Поражение'];
+    if(/^🤝|тур \d|матч|зрителей|xG|жеребь|Кубок|финал/i.test(t)) return ['nt-match','Матч'];
+    if(/€|спонсор|ТВ-|кредит|выручка|бюджет|премиальн/i.test(t)) return ['nt-money','Финансы'];
+    return ['nt-info','Событие'];
+  }
+  let lastSeenNewsTick=-1;
+  function renderNoti(){
+    const list=document.getElementById('noti-list'), cnt=document.getElementById('noti-cnt');
+    if(!list||!S) return;
+    const items=S.news.slice(0,60);
+    cnt.textContent=items.length?`последние ${items.length}`:'';
+    list.innerHTML=items.length?items.map(n=>{
+      const [cls,lbl]=notiKind(n.txt);
+      return `<div class="noti-item ${cls}"><div class="nt-date">${fmtDate(n.tick)} <span class="nt-tag">${lbl}</span></div>${n.txt}</div>`;
+    }).join(''):`<div class="noti-empty">Пока тихо. Запустите время — здесь появятся трансферы, результаты матчей и другие события.</div>`;
+    // индикатор «есть новое» на плавающей кнопке (мобильный режим)
+    const fab=document.getElementById('noti-fab');
+    if(fab){
+      const nb=document.getElementById('notibar');
+      const visible=nb&&nb.classList.contains('open');
+      const newest=items.length?items[0].tick:-1;
+      if(visible) lastSeenNewsTick=newest;
+      fab.classList.toggle('has-new',newest>lastSeenNewsTick);
+    }
+  }
+
+  const SCREENS={
+    dash(){
+      const next=S.schedule.find(e=>['league:round','euro:group','euro:ko'].includes(e.type));
+      const ww=weeklyWageBill(S);
+      return `
+      <div class="grid3">
+        <div class="kpi"><div class="v">${fmtM(S.money)}</div><div class="l">Баланс</div></div>
+        <div class="kpi"><div class="v">${teamStrength(S)}</div><div class="l">Сила команды</div></div>
+        <div class="kpi"><div class="v">${fmtM(ww)}</div><div class="l">Ведомость / нед (${fmtM(ww*52)}/год)</div></div>
+        <div class="kpi"><div class="v">${S.stats.attN?Math.round(S.stats.attSum/S.stats.attN).toLocaleString('ru'):'—'}</div><div class="l">Средняя посещаемость</div></div>
+      </div>
+      <div class="grid2" style="margin-top:14px;">
+        <div class="card"><div class="card-title">📅 Ближайшее событие</div>
+          ${next?`<b>${fmtDate(next.tick)}</b> — ${next.type==='league:round'?`тур ${next.data.r+1}, ${DIV_META[S.league.div].name}`:next.type==='cup:round'?'Кубок страны, '+CUP_STAGES[next.data.idx].name:next.type==='euro:group'?`еврокубок, тур ${next.data.md+1}`:'еврокубок, плей-офф'}`:'Межсезонье'}
+          ${S.lastMatch?`<div class="ds" style="margin-top:8px;">Последний матч: ${S.lastMatch.home?S.name:S.lastMatch.opp} ${S.lastMatch.home?S.lastMatch.myG+':'+S.lastMatch.opG:S.lastMatch.opG+':'+S.lastMatch.myG} ${S.lastMatch.home?S.lastMatch.opp:S.name} ${S.lastMatch.commentary?`<button class="btn sm" onclick="UI.showMatchReport()">📺 Трансляция</button>`:''}</div>`:''}
+        </div>
+        <div class="card"><div class="card-title">👔 Совет директоров</div>
+          <div class="row"><div class="info">Доверие</div><div style="width:50%"><div class="bar"><i style="width:${S.board.conf}%; background:${confColor(S.board.conf)}"></i></div></div></div>
+          <div class="ds" style="margin-top:6px;">Цель сезона: <b style="color:var(--gold)">топ-${S.board.target}</b> в ${DIV_META[S.league.div].name}. Сейчас: <b>${myPos(S)}-е</b>.</div>
+          ${S.board.conf<=30?'<div class="warn">Кресло шатается. Побеждайте — или ищите оправдания на пресс-конференции.</div>':''}
+        </div>
+      </div>
+      ${S.negs.length?`<div class="card"><div class="card-title">📨 Входящие предложения по игрокам</div>
+        ${S.negs.map(b=>{
+          const p=S.squad.find(x=>x.id===b.pid); if(!p)return '';
+          return `<div class="row"><div class="info"><span class="nm">«${b.club}» → ${p.name} (OVR ${p.ovr})</span>
+            <div class="ds">Предлагают <b style="color:var(--gold)">${fmtM(b.fee)}</b> · наша оценка ${fmtM(p.value)} · истекает через ${b.expire-S.tick} дн.</div></div>
+            <div class="acts">
+              <button class="btn sm gold" onclick="UI.bid(${b.bid},'accept')">Принять</button>
+              <button class="btn sm" ${b.countered?'disabled':''} onclick="UI.bid(${b.bid},'counter')">Торговаться (+22%)</button>
+              <button class="btn sm red" onclick="UI.bid(${b.bid},'reject')">Отказать</button>
+            </div></div>`;
+        }).join('')}</div>`:''}
+      ${S.trophies.length?`<div class="card"><div class="card-title">🏆 Трофеи (${S.trophies.length})</div>${S.trophies.slice(-8).map(t=>`<span class="tag gold" style="margin:2px;">🏆 ${t.name} — ${t.year}</span>`).join(' ')}</div>`:''}
+      <div class="card"><div class="card-title">📰 Журнал событий (последние ${Math.min(S.news.length,S.ui&&S.ui.newsExpand?100:25)} из ${S.news.length})
+        <button class="btn sm" style="float:right;" onclick="UI.toggleNews()">${S.ui&&S.ui.newsExpand?'Свернуть':'Показать больше'}</button></div>
+        <div class="newslist" style="max-height:${S.ui&&S.ui.newsExpand?'70vh':'380px'}; overflow-y:auto;">
+        ${S.news.slice(0,S.ui&&S.ui.newsExpand?100:25).map(n=>`<div><span style="color:var(--dim); font-size:.74rem;">${fmtDate(n.tick)}</span> · ${n.txt}</div>`).join('')}
+      </div></div>`;
+    },
+    league(){
+      const div=S.league.divs[S.league.div];
+      const t=sortedTable(div);
+      const rows=t.map((x,i)=>`<tr class="${x.isPlayer?'me':''}"><td>${i+1}</td><td>${x.name}</td><td>${x.P}</td><td>${x.W}</td><td>${x.D}</td><td>${x.L}</td><td>${x.GF}-${x.GA}</td><td><b>${x.Pts}</b></td></tr>`).join('');
+      const upcoming=S.league.rounds.filter(r=>!r.played).slice(0,6)
+        .map(r=>`<div class="row"><div class="info"><span class="nm">Тур ${r.r+1}</span><div class="ds">${fmtDate(r.tick)}</div></div></div>`).join('');
+      return `
+      <div class="grid2">
+        <div class="card"><div class="card-title">${DIV_META[S.league.div].name} — таблица</div>
+        <table><tr><th>#</th><th>Клуб</th><th>И</th><th>В</th><th>Н</th><th>П</th><th>Голы</th><th>О</th></tr>${rows}</table>
+        <div class="ds" style="margin-top:8px;">Топ-3 — повышение, низ-3 — вылет.${S.league.div===0?' Топ-4 — ЛЧ, 5-е — ЛЕ, 6-е — ЛК.':''}</div></div>
+        <div class="card"><div class="card-title">Календарь (38 туров, каждый клуб дома и в гостях)</div>${upcoming||'Сезон завершён.'}</div>
+      </div>`;
+    },
+    cup(){
+      const c=S.cup;
+      if(!c) return '<div class="card">Жеребьёвка кубка — в начале сезона.</div>';
+      const nextEv=S.schedule.find(e=>e.type==='cup:round'&&c.alive&&e.data.idx===c.stageIdx);
+      return `<div class="card"><div class="card-title">🏅 Кубок страны — ${seasonYear(S.season)}/${(seasonYear(S.season)+1)%100}</div>
+        ${c.alive?`<div class="note">Клуб в игре! Следующая стадия: <b>${CUP_STAGES[c.stageIdx].name}</b>${nextEv?' — '+fmtDate(nextEv.tick):''}. Призовые за победу: ${fmtM(CUP_STAGES[c.stageIdx].prize)}.</div>`
+          :c.history.length&&c.history[c.history.length-1].won?'<div class="note">🏆 КУБОК НАШ! Трофей в витрине.</div>':'<div class="warn">Клуб выбыл из розыгрыша. Следующий шанс — в новом сезоне.</div>'}
+        <div class="card-title" style="margin-top:12px;">Путь по сетке</div>
+        ${c.history.map(h=>`<div class="row"><div class="info"><span class="nm">${h.won?'✅':'❌'} ${h.stage}</span>
+          <div class="ds">${S.name} ${h.my}:${h.op}${h.pens||''} ${h.opp} ${h.home?'(дома)':'(в гостях)'}</div></div></div>`).join('')||'<div class="ds">Матчи ещё не сыграны. Стадии: 1/16 (сентябрь) → 1/8 (октябрь) → 1/4 (февраль) → 1/2 (апрель) → финал (конец мая).</div>'}
+        <div class="ds" style="margin-top:10px;">Кубок — на вылет, одна игра. Возможны сенсации: клуб Лиги 2 может выбить гранда. Ничья ведёт к серии пенальти.</div>
+      </div>`;
+    },
+    euro(){
+      const E=S.euro;
+      if(!E.comp) return '<div class="card">Клуб не участвует в еврокубках в этом сезоне. Квалификация — топ-6 Премьер-лиги.</div>';
+      const m=EURO_META[E.comp];
+      let html=`<div class="card"><div class="card-title">${m.icon} ${m.name}</div>`;
+      if(E.group){
+        const t=sortedTable(E.group);
+        html+=`<table><tr><th>#</th><th>Клуб</th><th>И</th><th>Голы</th><th>О</th></tr>${t.map((x,i)=>`<tr class="${x.isPlayer?'me':''}"><td>${i+1}</td><td>${x.name}</td><td>${x.P}</td><td>${x.GF}-${x.GA}</td><td><b>${x.Pts}</b></td></tr>`).join('')}</table>`;
+      }
+      const stages={group:'Групповой этап',r16:'1/8 финала',qf:'Четвертьфинал',sf:'Полуфинал',final:'Финал!',out:'Кампания завершена',champion:'🏆 ПОБЕДИТЕЛЬ!'};
+      html+=`<div style="margin-top:10px;">Стадия: <b style="color:var(--gold)">${stages[E.stage]||E.stage}</b></div>`;
+      html+=`<div class="note">Призовые: участие ${fmtM(m.participate)}, победа в туре ${fmtM(m.win)}, плей-офф ${fmtM(m.r16)} → финал ${fmtM(m.fin)}, трофей +${fmtM(m.trophy)}.</div></div>`;
+      return html;
+    },
+    squad(){
+      const sq=S.squad.slice().sort((a,b)=>POS_ORDER[a.pos]-POS_ORDER[b.pos]||b.ovr-a.ovr);
+      const xi=new Set(healthyXI(S).map(p=>p.id));
+      const win=isWindow(dateOf(S.tick));
+      const fg=formationGaps(S);
+      const posCount=['GK','DF','MF','FW'].map(ps=>`${POS_RU[ps]}: ${S.squad.filter(p=>p.pos===ps&&p.injuryUntil<=S.tick).length}`).join(' · ');
+      return `${fg.total?`<div class="warn">⚠️ Дыра в схеме! Не хватает: ${Object.entries(fg.gaps).map(([ps,n])=>`${POS_RU[ps]} ×${n}`).join(', ')}. Минимум: 1 ВР, 3 ЗЩ, 2 ПЗ, 1 НП. Штраф к силе: −${(fg.gaps.GK?12*fg.gaps.GK:0)+4*(fg.total-(fg.gaps.GK||0))}.</div>`:''}
+      <div class="card"><div class="card-title">Состав (${sq.length}/30) · сила XI: ${teamStrength(S)} · ${posCount} · тренер: ${S.staff.coach?`${S.staff.coach.name} (${S.staff.coach.skill})`:'нет'} <button class="btn sm" onclick="UI.coachList()">Сменить тренера</button></div>
+      ${sq.map(p=>{
+        const inj=p.injuryUntil>S.tick;
+        const st=p.sstats||{apps:0,goals:0,assists:0};
+        return `<div class="row"><div class="info">
+          <span class="nm">${xi.has(p.id)?'🟢':''} <span class="clickable" onclick="UI.playerCard(${p.id})">${p.name}</span> ${traitIcons(p)} <span class="tag">${POS_RU[p.pos]}</span> ${p.meta.loanedIn?'<span class="tag blue">аренда у нас</span>':''} ${inj?'<span class="tag red">травма</span>':''} ${p.contract.years<=1&&!p.meta.loanedIn?'<span class="tag gold">контракт истекает</span>':''}</span>
+          <div class="ds">${p.age} лет · OVR <b style="color:var(--gold)">${p.ovr}</b>${p.age<=23?` · потенциал ${p.pot}`:''} · ${fmtM(p.value)} · ${fmtM(p.contract.wage)}/нед · ${p.contract.years} г. · сезон: ${st.apps} м${p.pos!=='GK'?`, ${st.goals}+${st.assists}`:''}</div>
+        </div><div class="acts">
+          <button class="btn sm" onclick="UI.playerCard(${p.id})">👤</button>
+          ${p.meta.loanedIn?'<span class="tag">вернётся домой 1 июля</span>':`
+          <button class="btn sm" onclick="UI.renew(${p.id})">📝 Продлить</button>
+          <button class="btn sm" ${win?'':'disabled'} onclick="UI.loanOut(${p.id})">📋 В аренду</button>
+          <button class="btn sm red" ${win?'':'disabled'} onclick="UI.sell(${p.id})">Продать ~${fmtM(p.value)}</button>`}
+        </div></div>`;
+      }).join('')}</div>
+      ${S.loans.length?`<div class="card"><div class="card-title">📋 Наши игроки в аренде (${S.loans.length})</div>
+        ${S.loans.map(l=>`<div class="row"><div class="info"><span class="nm">${l.p.name} <span class="tag">${POS_RU[l.p.pos]}</span></span>
+          <div class="ds">в «${l.club}» до 1 июля · OVR ${l.p.ovr}${l.p.age<=22?' · растёт на игровой практике':''} · мы платим ${fmtM(Math.round(l.p.contract.wage*0.3))}/нед (30%)</div></div></div>`).join('')}
+      </div>`:''}`;
+    },
+    market(){
+      const d=dateOf(S.tick), win=isWindow(d);
+      const pool=S.market.pool.slice().sort((a,b)=>(b.meta.scouted?1:0)-(a.meta.scouted?1:0)||b.ovr-a.ovr);
+      return `
+      ${win?'<div class="note">Окно открыто (июль–август / январь). Рынок обновляется еженедельно.</div>':'<div class="warn">Трансферное окно закрыто. Покупки и продажи недоступны до '+(d.m<7?'июля':'января')+'.</div>'}
+      ${S.flags.banThisSummer&&(d.m===7||d.m===8)?'<div class="warn">🚫 ФФП-санкция: этим летом регистрация новичков запрещена.</div>':''}
+      <div class="card"><div class="card-title">🔍 Скауты (${S.scouts.length}/3)</div>
+        ${S.scouts.map((sc,i)=>`<div class="row"><div class="info"><span class="nm">${sc.name}</span><div class="ds">${sc.tier} · навык ${sc.skill} · ${fmtM(sc.wage)}/нед</div></div><div class="acts"><button class="btn sm red" onclick="UI.fireScout(${i})">Уволить</button></div></div>`).join('')||'<div class="ds">Скаутов нет — таланты сами себя не найдут.</div>'}
+        <div style="margin-top:8px; display:flex; gap:6px; flex-wrap:wrap;">
+          ${SCOUT_TIERS.map((t,i)=>`<button class="btn sm" onclick="UI.hireScout(${i})">${t.tier} (${fmtM(t.wage)}/нед)</button>`).join('')}
+        </div>
+        <div class="ds" style="margin-top:6px;">Оценка потенциала скаутом — приблизительная: чем выше класс скаута, тем точнее прогноз.</div>
+      </div>
+      <div class="card"><div class="card-title">💹 Рынок (${pool.length})</div>
+      <div class="note">Юниоры (до 18 лет), найденные вашими скаутами, подписываются в академию <b>круглый год</b> за компенсацию — трансферное окно им не нужно. Взрослые игроки — только в окно.</div>
+      ${pool.map(p=>{
+        const isYouthSign=p.age<=18&&p.meta.scouted;
+        const ask=Math.round(p.value*(p.meta.scouted?0.85:1.0)*1.05);
+        const comp=youthCompFee(p);
+        const refused=p.meta.refusedUntil&&p.meta.refusedUntil>S.tick;
+        return `<div class="row" style="${p.meta.scouted?'border-left:3px solid var(--green); padding-left:8px;':''}"><div class="info">
+        <span class="nm clickable" onclick="UI.playerCard(${p.id},'market')">${p.name}</span> ${traitIcons(p)} <span class="tag">${POS_RU[p.pos]}</span> ${p.meta.scouted?'<span class="tag green">🔎 скаут</span>':''} ${isYouthSign?'<span class="tag gold">юниор — вне окна</span>':p.meta.youth?'<span class="tag blue">молодой</span>':''} ${refused?`<span class="tag red">отказ, ${p.meta.refusedUntil-S.tick} дн.</span>`:''}
+        <div class="ds">${p.age} лет · OVR <b style="color:var(--gold)">${p.ovr}</b> · потенциал ${p.meta.scouted?'~'+p.meta.potSeen+' (оценка)':p.pot} · ${isYouthSign?`компенсация ~<b>${fmtM(comp)}</b> · стипендия ~${fmtM(Math.round(wageOf(p.ovr)*0.25))}/нед`:`запрос агента ~<b>${fmtM(ask)}</b> · зарплата ~${fmtM(Math.round(wageOf(p.ovr)*1.12))}/нед`}${p.meta.expire?` · уйдёт через ${p.meta.expire-S.tick} дн.`:''}</div>
+        </div><div class="acts">
+        <button class="btn sm" onclick="UI.playerCard(${p.id},'market')">👤 Профиль</button>
+        ${isYouthSign
+          ?`<button class="btn sm gold" ${S.money>=comp?'':'disabled'} onclick="UI.signYouth(${p.id})">🎓 В академию ${fmtM(comp)}</button>`
+          :`<button class="btn sm ${win&&!refused?'gold':''}" ${win&&!refused?'':'disabled'} onclick="UI.negotiate(${p.id})">💬 Переговоры</button>
+        ${p.age<=23?`<button class="btn sm" ${win?'':'disabled'} onclick="UI.rentIn(${p.id})">Аренда ${fmtM(Math.max(100000,Math.round(p.value*0.08)))}</button>`:''}`}
+        </div></div>`;
+      }).join('')||'<div class="ds">Пусто. Рынок наполняется в трансферные окна, скауты находят таланты круглый год.</div>'}
+      </div>`;
+    },
+    academy(){
+      const a=S.academy;
+      return `<div class="card"><div class="card-title">🎓 Академия — уровень ${a.level}/5 ${a.project?`<span class="tag gold">стройка, готова через ${a.project.done-S.tick} дн.</span>`:''}</div>
+      <div class="ds">Уровень определяет качество и число юниоров в ежегодном наборе (1 июля) и скорость их развития. Содержание: ${fmtM(a.level*25000)}/нед.</div>
+      <div style="margin:10px 0;"><button class="btn" onclick="UI.upAcademy()">🏗️ Улучшить ${a.level<5?`(${fmtM(ACADEMY_UP[a.level])}, ~6 мес.)`:'(макс.)'}</button></div>
+      ${a.youth.map(p=>`<div class="row"><div class="info"><span class="nm clickable" onclick="UI.playerCard(${p.id})">${p.name}</span> ${traitIcons(p)} <span class="tag">${POS_RU[p.pos]}</span> ${p.meta.scouted?'<span class="tag green">🔎 находка скаута</span>':''}
+        <div class="ds">${p.age} лет · OVR ${p.ovr} · потенциал ${p.meta.scouted?'~'+p.meta.potSeen:p.pot}</div></div>
+        <div class="acts"><button class="btn sm" onclick="UI.playerCard(${p.id})">👤</button><button class="btn sm" ${p.age>=17?'':'disabled'} onclick="UI.promote(${p.id})">${p.age>=17?'⬆️ В основу':'до 17 лет'}</button></div></div>`).join('')||'<div class="ds">Воспитанников пока нет — следующий набор 1 июля.</div>'}
+      </div>`;
+    },
+    stadium(){
+      const st=S.stadium, eq=DIV_META[S.league.div].eqPrice;
+      const avg=S.stats.attN?Math.round(S.stats.attSum/S.stats.attN):0;
+      const fill=avg?Math.round(avg/st.capacity*100):0;
+      return `
+      <div class="grid3">
+        <div class="kpi"><div class="v">${st.capacity.toLocaleString('ru')}</div><div class="l">Вместимость (потолок ${STADIUM_HARD_CAP.toLocaleString('ru')})</div></div>
+        <div class="kpi"><div class="v">${avg?avg.toLocaleString('ru'):'—'}</div><div class="l">Средняя посещаемость ${fill?`(${fill}%)`:''}</div></div>
+        <div class="kpi"><div class="v">€${st.ticketPrice}</div><div class="l">Цена билета (рынок ~€${eq})</div></div>
+      </div>
+      <div class="card" style="margin-top:14px;"><div class="card-title">🎫 Ценовая политика</div>
+        <button class="btn sm" onclick="UI.price(-5)">−5</button> <button class="btn sm" onclick="UI.price(-1)">−1</button>
+        <b style="margin:0 10px; color:var(--gold);">€${st.ticketPrice}</b>
+        <button class="btn sm" onclick="UI.price(1)">+1</button> <button class="btn sm" onclick="UI.price(5)">+5</button>
+        <div class="ds" style="margin-top:6px;">Завышенная цена сокращает посещаемость: спрос эластичен относительно средней по дивизиону (€${eq}).</div>
+      </div>
+      <div class="card"><div class="card-title">🏗️ Расширение ${st.project?`<span class="tag gold">идёт стройка: +${st.project.seats.toLocaleString('ru')} мест, через ${st.project.done-S.tick} дн.</span>`:''}</div>
+        <div class="ds">Правила как в жизни: за один проект — не более +25% вместимости и не более 8 000 мест; €4 500–5 800 за место; ~1 месяц на 1 000 мест; совет требует заполняемость ≥80%; абсолютный потолок — 105 000 (безопасность и градостроительные нормы).</div>
+        <div style="margin-top:10px; display:flex; gap:6px; flex-wrap:wrap;">
+          ${[1000,2000,4000,8000].map(s=>`<button class="btn sm" ${st.project?'disabled':''} onclick="UI.expand(${s})">+${s.toLocaleString('ru')} (~${fmtM(s*(st.capacity+s>60000?5800:4500))})</button>`).join('')}
+        </div>
+      </div>
+      <div class="card"><div class="card-title">🏬 Инфраструктура</div>
+        ${Object.entries(FACILITIES).map(([k,f])=>{
+          const lvl=st.fac[k];
+          return `<div class="row"><div class="info"><span class="nm">${f.label} — ур. ${lvl}/3</span><div class="ds">${f.desc}</div></div>
+          <div class="acts">${lvl<3?`<button class="btn sm" onclick="UI.upFac('${k}')">Улучшить (${fmtM(f.costs[lvl])})</button>`:'<span class="tag green">макс.</span>'}</div></div>`;
+        }).join('')}
+      </div>`;
+    },
+    finance(){
+      const f=S.fin;
+      const cats=Object.entries(f.byCat).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]));
+      const ffpSum=f.ffp.reduce((a,b)=>a+b,0);
+      return `
+      <div class="grid3">
+        <div class="kpi"><div class="v">${fmtM(f.season.inc)}</div><div class="l">Доходы за сезон</div></div>
+        <div class="kpi"><div class="v">${fmtM(f.season.exp)}</div><div class="l">Расходы за сезон</div></div>
+        <div class="kpi"><div class="v" style="color:${f.season.inc>=f.season.exp?'var(--green)':'var(--red)'}">${fmtM(f.season.inc-f.season.exp)}</div><div class="l">Сезонный результат</div></div>
+      </div>
+      <div class="card" style="margin-top:14px;"><div class="card-title">⚖️ Финансовый фэйр-плей</div>
+        <div class="ds">Допустимый совокупный убыток за 3 сезона: €80M. Сейчас: <b style="color:${ffpSum>=-80e6?'var(--green)':'var(--red)'}">${fmtM(ffpSum)}</b> (${f.ffp.length} закрытых сезона). Нарушение = штраф €20M + летний трансферный бан.</div>
+      </div>
+      <div class="card"><div class="card-title">🏦 Кредит (7% годовых)</div>
+        Долг: <b style="color:var(--red)">${fmtM(S.loan.principal)}</b> · Лимит банка для клуба: <b style="color:var(--gold)">${fmtM(loanLimit(S))}</b>
+        <div class="ds" style="margin:4px 0;">Лимит привязан к доходам (ТВ + спонсоры). Долг выше 60% лимита тревожит совет (−доверие). При балансе ниже −€50M — увольнение за доведение клуба до банкротства.</div>
+        <div style="margin-top:8px; display:flex; gap:6px; flex-wrap:wrap;">
+          ${[2e6,10e6,25e6,50e6].map(a=>`<button class="btn sm" ${S.loan.principal+a>loanLimit(S)?'disabled':''} onclick="UI.loan(${a})">Взять ${fmtM(a)}</button>`).join('')}
+          <button class="btn sm" onclick="UI.repay()">Погасить (до ${fmtM(Math.min(S.loan.principal,S.money))})</button>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="card"><div class="card-title">Структура (накопленно)</div>
+          ${cats.slice(0,12).map(([k,v])=>`<div class="row"><div class="info">${FIN_CATS[k]||k}</div><b style="color:${v>=0?'var(--green)':'var(--red)'}">${fmtM(v)}</b></div>`).join('')}
+        </div>
+        <div class="card"><div class="card-title">Последние операции</div>
+          ${f.ledger.slice(0,14).map(l=>`<div class="row"><div class="info"><div class="ds">${fmtDate(l.tick)} · ${l.note||FIN_CATS[l.cat]}</div></div><b style="color:${l.amt>=0?'var(--green)':'var(--red)'}">${fmtM(l.amt)}</b></div>`).join('')}
+        </div>
+      </div>
+      <div class="card"><button class="btn gold" onclick="UI.showSaves()">💾 Сохранения (слоты, файл)</button> <button class="btn" onclick="UI.downloadCurrent()">⬇ Скачать сейв-файл</button></div>`;
+    },
+    club(){
+      return `<div class="card"><div class="card-title">🤝 Спонсорские контракты</div>
+      ${S.sponsors.slots.map(slot=>`
+        <div class="row"><div class="info"><span class="nm">${slot.label}</span>
+        ${slot.deal?`<div class="ds">${slot.deal.name} · ${fmtM(slot.deal.perYear)}/год · ещё ${slot.deal.years} г.${slot.deal.bonus?` · <span style="color:var(--gold)">бонус ${fmtM(slot.deal.bonus.amount)} ${slot.deal.bonus.label}</span>`:''}</div>`:'<div class="ds">Слот свободен</div>'}
+        </div><div class="acts" style="flex-direction:column; align-items:flex-end;">
+        ${slot.deal?'<span class="tag green">активен</span>':slot.offers.map((o,i)=>`<button class="btn sm gold" onclick="UI.sponsor('${slot.key}',${i})">${o.name}: ${fmtM(o.perYear)}/г × ${o.years}${o.bonus?` + ${fmtM(o.bonus.amount)} ${o.bonus.label}`:''}</button>`).join('')||'<span class="tag">предложений нет</span>'}
+        </div></div>`).join('')}
+      <div class="ds" style="margin-top:8px;">Стоимость контрактов зависит от дивизиона, бренда и аудитории. Новые предложения приходят каждое лето.</div>
+      </div>
+      <div class="card"><div class="card-title">📈 Клуб</div>
+        <div class="row"><div class="info">Бренд</div><div style="width:50%"><div class="bar"><i style="width:${S.brand}%"></i></div></div></div>
+        <div class="row"><div class="info">Репутация</div><div style="width:50%"><div class="bar"><i style="width:${S.rep}%"></i></div></div></div>
+        <div class="row"><div class="info">Интерес фанатов (потенциальная аудитория матча)</div><b>${Math.round(S.attDemand).toLocaleString('ru')}</b></div>
+      </div>`;
+    },
+    history(){
+      const H=S.history;
+      const bestPos=H.length?H.reduce((b,h)=>h.div<b.div||(h.div===b.div&&h.pos<b.pos)?h:b,H[0]):null;
+      const totalCups=S.trophies.length;
+      return `
+      <div class="grid3">
+        <div class="kpi"><div class="v">${S.season}</div><div class="l">Сезонов у руля</div></div>
+        <div class="kpi"><div class="v">${totalCups}</div><div class="l">Трофеев</div></div>
+        <div class="kpi"><div class="v">${bestPos?bestPos.pos+'-е, '+bestPos.divName:'—'}</div><div class="l">Лучший результат (${bestPos?bestPos.season:'—'})</div></div>
+      </div>
+      <div class="card" style="margin-top:14px;"><div class="card-title">🏆 Зал славы</div>
+        ${S.trophies.length?S.trophies.map(t=>`<span class="tag gold" style="margin:3px; font-size:.85rem; padding:4px 10px;">🏆 ${t.name} — ${t.year}</span>`).join(''):'<span class="ds">Витрина пуста. Время творить историю.</span>'}
+      </div>
+      <div class="card"><div class="card-title">📜 Летопись сезонов</div>
+        ${H.length?`<table><tr><th>Сезон</th><th>Лига</th><th>Место</th><th>И-В-Н-П</th><th>Голы</th><th>Очки</th><th>Кубок</th><th>Еврокубки</th><th>Ср. посещ.</th><th>Фин. итог</th></tr>
+        ${H.slice().reverse().map(h=>`<tr ${h.pos===1?'class="me"':''}><td>${h.season}/${(h.season+1)%100}</td><td>${h.divName}</td><td><b>${h.pos===1?'🥇':h.pos===2?'🥈':h.pos===3?'🥉':h.pos+'-е'}</b></td><td>${h.w+h.d+h.l}-${h.w}-${h.d}-${h.l}</td><td>${h.gf}:${h.ga}</td><td><b>${h.pts}</b></td><td>${h.cup}</td><td>${h.euro}</td><td>${h.avgAtt?h.avgAtt.toLocaleString('ru'):'—'}</td><td style="color:${h.net>=0?'var(--green)':'var(--red)'}">${fmtM(h.net)}</td></tr>`).join('')}</table>`
+        :'<div class="ds">Первый сезон ещё не завершён — летопись начнётся после его окончания.</div>'}
+      </div>`;
+    },
+  };
+
+  function autosave(){
+    if(!S) return;
+    const mode=saveGame(S);
+    const el=$('save-ind');
+    if(el){
+      el.textContent=mode==='memory'?'⚠ в памяти':'✓ сохранено';
+      el.style.color=mode==='memory'?'var(--gold)':'var(--dim)';
+      clearTimeout(autosave._t);
+      autosave._t=setTimeout(()=>{ el.textContent=''; },2000);
+    }
+  }
+
+  window.UI={
+    start:startGame,
+    tab(k){ tab=k; render(); },
+    days(n){ for(let i=0;i<n;i++) nextDay(S); autosave(); render(); },
+    toMatch(){
+      for(let i=0;i<70;i++){
+        nextDay(S);
+        const last=S.news[0];
+        if(last&&last.tick===S.tick&&/[✅❌➖⭐🟠🟢]/.test(last.txt.slice(0,3))) break;
+        const ev=S.schedule[0];
+        if(!ev) break;
+      }
+      autosave(); render();
+    },
+    buy(id){ err(buyPlayer(S,id)); autosave(); render(); },
+    negotiate(id){
+      const p=S.market.pool.find(x=>x.id===id);
+      if(!p){ render(); return; }
+      const ask=askPrice(p);
+      showModal(`<h3 style="color:var(--gold); margin-bottom:6px;">💬 Переговоры: ${p.name}</h3>
+        <div class="ds" style="margin-bottom:10px;">${p.age} лет · OVR ${p.ovr} · потенциал ${p.meta.scouted?'~'+p.meta.potSeen:p.pot} · запрос агента ~${fmtM(ask)}</div>
+        ${OFFER_LEVELS.map((L,i)=>{
+          const sum=Math.round(ask*L.mult);
+          return `<div class="row"><div class="info"><span class="nm">${L.label} предложение</span>
+            <div class="ds">шанс согласия ≈ ${L.chance+(p.meta.scouted?5:0)}%</div></div>
+            <div class="acts"><button class="btn sm ${i===2?'gold':''}" ${S.money<sum?'disabled':''} onclick="UI.offer(${id},${i})">${fmtM(sum)}</button></div></div>`;
+        }).join('')}
+        <div class="ds" style="margin-top:10px;">Отказ заморозит переговоры на 14 дней — агент обидчивый.</div>
+        <div style="margin-top:10px;"><button class="btn" onclick="UI.closeModal()">Отмена</button></div>`);
+    },
+    offer(id,level){ this.closeModal(); err(makeOffer(S,id,level)); autosave(); render(); },
+    bid(bidId,action){ err(respondBid(S,bidId,action)); autosave(); render(); },
+    toggleNews(){ if(!S.ui)S.ui={}; S.ui.newsExpand=!S.ui.newsExpand; render(); },
+    toggleNoti(){
+      const nb=document.getElementById('notibar');
+      if(!nb) return;
+      nb.classList.toggle('open');
+      if(nb.classList.contains('open')&&S&&S.news.length) lastSeenNewsTick=S.news[0].tick;
+      const fab=document.getElementById('noti-fab');
+      if(fab) fab.classList.remove('has-new');
+    },
+    showMatchReport(){
+      const lm=S.lastMatch;
+      if(!lm||!lm.commentary) return;
+      showModal(`<h3 style="color:var(--gold); margin-bottom:4px;">📺 ${lm.home?S.name:lm.opp} ${lm.home?lm.myG+':'+lm.opG:lm.opG+':'+lm.myG} ${lm.home?lm.opp:S.name}</h3>
+        <div class="ds" style="margin-bottom:10px;">${lm.comp}</div>
+        <div style="max-height:55vh; overflow-y:auto;">
+        ${lm.commentary.map(l=>`<div style="padding:5px 0; border-bottom:1px solid rgba(38,52,79,.4); font-size:.86rem;"><b style="color:var(--gold); display:inline-block; width:34px;">${l.min}'</b> ${l.txt}</div>`).join('')}
+        </div>
+        <div style="margin-top:12px;"><button class="btn" onclick="UI.closeModal()">Закрыть</button></div>`);
+    },
+    loanOut(id){ err(loanOut(S,id)); autosave(); render(); },
+    rentIn(id){ err(rentIn(S,id)); autosave(); render(); },
+    signYouth(id){ err(signYouth(S,id)); autosave(); render(); },
+    playerCard(id){
+      const p=findPlayer(id); if(!p) return;
+      const inSquad=S.squad.includes(p), inMarket=S.market.pool.includes(p), inAcademy=S.academy.youth.includes(p);
+      const loanRec=S.loans.find(l=>l.p===p);
+      const st=p.sstats||{apps:0,goals:0,assists:0};
+      const last=p.lastStats;
+      const eff=effOvr(p), effC=effOvr(p,'cup');
+      const inj=p.injuryUntil>S.tick;
+      const where=inSquad?'Основной состав':inMarket?'Трансферный рынок':inAcademy?'Академия':loanRec?`В аренде («${loanRec.club}»)`:'—';
+      const traitRows=(p.traits&&p.traits.length)?p.traits.map(k=>{const t=TRAITS[k];return t?`<div class="row"><div class="info"><span class="nm">${t.ic} ${t.nm}</span><div class="ds">${t.ds}</div></div></div>`:'';}).join(''):'<div class="ds">Особых талантов нет — простой работяга.</div>';
+      const goalLine=p.pos==='GK'?'':`<div class="kpi"><div class="v">${st.goals}</div><div class="l">Голы</div></div><div class="kpi"><div class="v">${st.assists}</div><div class="l">Ассисты</div></div>`;
+      showModal(`<h3 style="color:var(--gold); margin-bottom:2px;">${p.name} ${traitIcons(p)}</h3>
+        <div class="ds" style="margin-bottom:10px;">${POS_RU[p.pos]} · ${p.age} лет · ${where}${inj?` · <span style="color:var(--red)">травма ещё ~${Math.ceil((p.injuryUntil-S.tick)/7)} нед.</span>`:''}</div>
+        <div class="grid3" style="margin-bottom:10px;">
+          <div class="kpi"><div class="v">${p.ovr}${eff!==p.ovr?` <span style="font-size:.8rem;color:var(--green)">(${eff} эфф.)</span>`:''}</div><div class="l">OVR${effC!==eff?` · в кубках ${effC}`:''}</div></div>
+          <div class="kpi"><div class="v">${inMarket&&p.meta.scouted?'~'+p.meta.potSeen:p.pot}</div><div class="l">Потенциал${inMarket&&p.meta.scouted?' (оценка скаута)':''}</div></div>
+          <div class="kpi"><div class="v">${fmtM(p.value)}</div><div class="l">Рыночная стоимость</div></div>
+        </div>
+        <div class="card" style="margin-bottom:10px;"><div class="card-title">📊 Статистика за сезон</div>
+          <div class="grid3">
+            <div class="kpi"><div class="v">${st.apps}</div><div class="l">Матчи</div></div>
+            ${goalLine}
+          </div>
+          ${last?`<div class="ds" style="margin-top:8px;">Прошлый сезон: ${last.apps} матчей${p.pos!=='GK'?`, ${last.goals} голов, ${last.assists} ассистов`:''}.</div>`:''}
+        </div>
+        <div class="card" style="margin-bottom:10px;"><div class="card-title">💼 Контракт</div>
+          <div class="ds">Зарплата: <b style="color:var(--text)">${fmtM(p.contract.wage)}/нед</b> (${fmtM(p.contract.wage*52)}/год) · осталось ${p.contract.years} г.${p.meta.loanedIn?' · аренда у нас (платим 70%)':''}</div>
+        </div>
+        <div class="card" style="margin-bottom:10px;"><div class="card-title">✨ Специальные таланты</div>${traitRows}</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          ${inSquad&&!p.meta.loanedIn?`<button class="btn sm" onclick="UI.closeModal();UI.renew(${p.id})">📝 Продлить</button>
+            <button class="btn sm red" ${isWindow(dateOf(S.tick))?'':'disabled'} onclick="UI.closeModal();UI.sell(${p.id})">Продать ~${fmtM(p.value)}</button>`:''}
+          ${inMarket?(p.age<=18&&p.meta.scouted
+            ?`<button class="btn sm gold" onclick="UI.closeModal();UI.signYouth(${p.id})">🎓 В академию ${fmtM(youthCompFee(p))}</button>`
+            :`<button class="btn sm gold" ${isWindow(dateOf(S.tick))?'':'disabled'} onclick="UI.closeModal();UI.negotiate(${p.id})">💬 Переговоры</button>`):''}
+          ${inAcademy?`<button class="btn sm gold" ${p.age>=17?'':'disabled'} onclick="UI.closeModal();UI.promote(${p.id})">${p.age>=17?'⬆️ В основу':'до 17 лет'}</button>`:''}
+          <button class="btn sm" onclick="UI.closeModal()">Закрыть</button>
+        </div>`);
+    },
+    sell(id){ err(sellPlayer(S,id)); autosave(); render(); },
+    renew(id){ err(renewContract(S,id)); autosave(); render(); },
+    hireScout(i){ err(hireScout(S,i)); render(); },
+    fireScout(i){ fireScout(S,i); render(); },
+    promote(id){ err(promoteYouth(S,id)); render(); },
+    upAcademy(){ err(upgradeAcademy(S)); render(); },
+    expand(s){ err(startExpansion(S,s)); render(); },
+    upFac(k){ err(upgradeFacility(S,k)); render(); },
+    price(d){ S.stadium.ticketPrice=clamp(S.stadium.ticketPrice+d,5,150); render(); },
+    sponsor(k,i){ err(acceptSponsor(S,k,i)); render(); },
+    loan(a){ err(takeLoan(S,a)); render(); },
+    repay(){ err(repayLoan(S,Math.min(S.loan.principal,S.money))); render(); },
+    coachList(){
+      const cands=coachCandidates(S);
+      showModal(`<h3 style="color:var(--gold); margin-bottom:10px;">Кандидаты в тренеры</h3>`+cands.map((c,i)=>
+        `<div class="row"><div class="info"><span class="nm">${c.name}</span><div class="ds">навык ${c.skill} · ${fmtM(c.wage)}/нед</div></div>
+        <div class="acts"><button class="btn sm gold" onclick='UI._hireCoach(${JSON.stringify(c)})'>Нанять</button></div></div>`).join('')+
+        `<div style="margin-top:10px;"><button class="btn" onclick="UI.closeModal()">Закрыть</button></div>`);
+    },
+    _hireCoach(c){ hireCoach(S,c); this.closeModal(); render(); },
+    closeModal(){ $('modal-bg').classList.remove('on'); },
+    // ===== СОХРАНЕНИЯ =====
+    showSaves(){
+      const fmtAt=ts=>{ const dt=new Date(ts); return dt.toLocaleDateString('ru-RU')+' '+dt.toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'}); };
+      const slotRow=(slot,label)=>{
+        const m=slotMeta(slot);
+        return `<div class="row"><div class="info">
+          <span class="nm">${label}</span>
+          ${m?`<div class="ds">${m.badge} ${m.name} · сезон ${m.season}/${(m.season+1)%100} · ${m.div} · ${fmtM(m.money)} · 🏆${m.trophies}<br>игровая дата: ${m.date} · записано: ${fmtAt(m.at)}</div>`
+             :'<div class="ds">— пусто —</div>'}
+        </div><div class="acts">
+          ${S?`<button class="btn sm gold" onclick="UI.saveSlot('${slot}')">💾 Сохранить</button>`:''}
+          ${m?`<button class="btn sm" onclick="UI.loadSlot('${slot}')">▶ Загрузить</button>
+               <button class="btn sm" onclick="UI.downloadSlot('${slot}')">⬇ В файл</button>
+               <button class="btn sm red" onclick="UI.clearSlot('${slot}')">✕</button>`:''}
+        </div></div>`;
+      };
+      let warn='';
+      try{ localStorage.setItem('fc2_test','1'); localStorage.removeItem('fc2_test'); }
+      catch(e){ warn='<div class="warn">⚠️ Браузерное хранилище недоступно (приватный режим или песочница). Слоты живут до закрытия вкладки — пользуйтесь «⬇ В файл», чтобы не потерять прогресс!</div>'; }
+      showModal(`<h3 style="color:var(--gold); margin-bottom:10px;">💾 Сохранения</h3>${warn}
+        ${slotRow('auto','🔄 Автосохранение')}
+        ${[0,1,2].map(i=>slotRow(i,'Слот '+(i+1))).join('')}
+        <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
+          ${S?`<button class="btn" onclick="UI.downloadCurrent()">⬇ Скачать текущую игру в файл</button>`:''}
+          <button class="btn" onclick="UI.pickFile()">📂 Загрузить из файла</button>
+          <button class="btn" onclick="UI.showPaste()">📋 Вставить текстом</button>
+          <button class="btn" onclick="UI.closeModal()">Закрыть</button>
+        </div>
+        <div class="ds" style="margin-top:8px;">Автосохранение пишется после каждого действия. Файл .json можно перенести на другое устройство.</div>`);
+    },
+    saveSlot(slot){
+      if(!S) return;
+      const mode=saveToSlot(S,slot);
+      if(mode==='memory') alert('Сохранено во временную память (хранилище браузера недоступно). Скачайте файл для надёжности!');
+      this.showSaves();
+    },
+    loadSlot(slot){
+      const loaded=loadFromSlot(slot);
+      if(!loaded){ alert('Слот пуст или сейв повреждён'); return; }
+      this._applyLoaded(loaded);
+    },
+    clearSlot(slot){
+      if(!confirm('Удалить это сохранение?')) return;
+      deleteSlot(slot); this.showSaves();
+    },
+    downloadSlot(slot){
+      const loaded=loadFromSlot(slot);
+      if(loaded) this._download(loaded);
+    },
+    downloadCurrent(){ if(S) this._download(S); },
+    _download(state){
+      const d=dateOf(state.tick);
+      const fname=`chairman_${state.name.replace(/\s+/g,'_')}_${d.y}-${String(d.m).padStart(2,'0')}-${String(d.d).padStart(2,'0')}.json`;
+      const blob=new Blob([serialize(state)],{type:'application/json'});
+      const url=URL.createObjectURL(blob);
+      const a=document.createElement('a');
+      a.href=url; a.download=fname;
+      document.body.appendChild(a); a.click();
+      setTimeout(()=>{ document.body.removeChild(a); URL.revokeObjectURL(url); },100);
+    },
+    pickFile(){
+      const inp=document.createElement('input');
+      inp.type='file'; inp.accept='.json,application/json';
+      inp.onchange=()=>{
+        const f=inp.files&&inp.files[0];
+        if(!f) return;
+        const reader=new FileReader();
+        reader.onload=()=>{
+          const loaded=deserialize(reader.result);
+          if(!loaded){ alert('Файл не является сохранением игры или версия несовместима'); return; }
+          UI._applyLoaded(loaded);
+        };
+        reader.readAsText(f);
+      };
+      inp.click();
+    },
+    showPaste(){
+      showModal(`<h3 style="color:var(--gold);">📋 Вставить сохранение текстом</h3>
+        <textarea id="imp-area" placeholder="Вставьте JSON сохранения..."></textarea>
+        <div style="margin-top:10px;"><button class="btn gold" onclick="UI.doImport()">Загрузить</button> <button class="btn" onclick="UI.showSaves()">Назад</button></div>`);
+    },
+    doImport(){
+      try{
+        const loaded=deserialize(document.getElementById('imp-area').value);
+        if(!loaded){ alert('Неверный формат или версия сохранения'); return; }
+        this._applyLoaded(loaded);
+      }catch(e){ alert('Ошибка: '+e.message); }
+    },
+    _applyLoaded(loaded){
+      S=loaded; setSeed((S.seed||1)+S.tick);
+      autosave();
+      $('screen-select').style.display='none'; $('game-root').style.display='block';
+      this.closeModal(); render();
+    },
+    continueGame(){
+      const loaded=loadFromSlot('auto')||legacyLoad();
+      if(loaded) this._applyLoaded(loaded);
+      else alert('Автосохранение не найдено');
+    },
+    newCareer(){
+      deleteSlot('auto'); storeDel('fc_v2');
+      S=null;
+      $('game-root').style.display='none';
+      $('screen-select').style.display='block';
+    },
+    // Совместимость со старыми кнопками
+    showExport(){ this.showSaves(); },
+    showImport(){ this.showSaves(); },
+  };
+
+  // Экран выбора клуба
+  $('club-list').innerHTML=PRESETS.map(c=>`
+    <div class="club-card" onclick="UI.start(${c.id})">
+      <div class="b">${c.badge}</div><div class="n">${c.nm}</div>
+      <div class="d">${c.desc}</div>
+      <div style="margin-top:10px; display:flex; gap:6px; flex-wrap:wrap;">
+        <span class="tag gold">${DIV_META[c.div].name}</span>
+        <span class="tag green">${fmtM(c.money)}</span>
+        <span class="tag">🏟️ ${c.cap.toLocaleString('ru')}</span>
+      </div>
+    </div>`).join('');
+  // Превью сохранений на стартовом экране
+  (function(){
+    const am=slotMeta('auto');
+    if(am||legacyLoad()) $('continue-btn').style.display='inline-block';
+    const metas=[['auto','🔄 Автосейв'],[0,'Слот 1'],[1,'Слот 2'],[2,'Слот 3']]
+      .map(([s,l])=>({s,l,m:slotMeta(s)})).filter(x=>x.m);
+    if(metas.length){
+      $('slot-preview').innerHTML='<div class="card"><div class="card-title">💾 Найденные сохранения</div>'+
+        metas.map(x=>`<div class="row"><div class="info"><span class="nm">${x.l}: ${x.m.badge} ${x.m.name}</span>
+          <div class="ds">сезон ${x.m.season}/${(x.m.season+1)%100} · ${x.m.div} · ${fmtM(x.m.money)} · 🏆${x.m.trophies}</div></div>
+          <div class="acts"><button class="btn sm gold" onclick="UI.loadSlot('${x.s}')">▶ Играть</button></div></div>`).join('')+'</div>';
+    }
+  })();
+})();
+}
+// для headless-тестов в Node
+if(typeof module!=='undefined') module.exports={newGame,nextDay,dateOf,sortedTable,myPos,teamStrength,buyPlayer,sellPlayer,startExpansion,upgradeFacility,hireScout,weeklyWageBill,setSeed,signYouth,youthCompFee,TRAITS,effOvr,rollTraits,STADIUM_HARD_CAP,makeOffer,askPrice,respondBid,loanOut,rentIn,playCupRound,boardReview,isWindow,fmtM,formationGaps,loanLimit,buildCommentary,takeLoan,respondBid:respondBid,paySponsorBonuses,refreshSponsorOffers,acceptSponsor,serialize,deserialize,migrate,saveMeta};
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a0ab4ec19b7e2c40',t:'MTc4MTI5MzAyMA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
